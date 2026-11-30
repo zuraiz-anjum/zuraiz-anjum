@@ -46,7 +46,7 @@ Most of these are graders or eval harnesses scoring something wrong, quietly. Me
 | [LiteLLM #44230](https://github.com/BerriAI/litellm/pull/44230) | Streams where the provider sent no usage were logged at 0 tokens and $0, so spend tracking undercounted that traffic. A regression from [#42323](https://github.com/BerriAI/litellm/pull/42323). |
 
 <!-- UPSTREAM:START -->
-Merged upstream: **7** across **4** projects. In review: **27** across **19** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **8** across **5** projects. In review: **26** across **18** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -67,6 +67,10 @@ Merged upstream: **7** across **4** projects. In review: **27** across **19** pr
 **comet-ml/opik**
 
 - [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
+
+**Farama-Foundation/Gymnasium**
+
+- [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
 
 **preferencemodel/karotte**
 
@@ -121,10 +125,6 @@ Merged upstream: **7** across **4** projects. In review: **27** across **19** pr
 **collinear-ai/yc-bench**
 
 - [#48](https://github.com/collinear-ai/yc-bench/pull/48) fix: start each episode with a fresh conversation in multi-episode runs
-
-**Farama-Foundation/Gymnasium**
-
-- [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
 
 **harbor-framework/harbor**
 
