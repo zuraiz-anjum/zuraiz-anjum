@@ -46,7 +46,7 @@ Most of these are graders or eval harnesses scoring something wrong, quietly. Me
 | [LiteLLM #44230](https://github.com/BerriAI/litellm/pull/44230) | Streams where the provider sent no usage were logged at 0 tokens and $0, so spend tracking undercounted that traffic. A regression from [#42323](https://github.com/BerriAI/litellm/pull/42323). |
 
 <!-- UPSTREAM:START -->
-Merged upstream: **8** across **5** projects. In review: **26** across **18** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **9** across **6** projects. In review: **25** across **18** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -76,6 +76,10 @@ Merged upstream: **8** across **5** projects. In review: **26** across **18** pr
 
 - [#141](https://github.com/preferencemodel/karotte/pull/141) Anchor the RegexJudge examples to the end of the reply
 
+**xlang-ai/OSWorld**
+
+- [#687](https://github.com/xlang-ai/OSWorld/pull/687) fix(calc): read single absolute cells in conditional formatting formulas
+
 #### In review
 
 **NVIDIA-NeMo/Gym**
@@ -100,11 +104,6 @@ Merged upstream: **8** across **5** projects. In review: **26** across **18** pr
 
 - [#950](https://github.com/rllm-org/rllm/pull/950) fix(eval): do not read the next word as the MCQ answer letter
 - [#792](https://github.com/rllm-org/rllm/pull/792) fix(sandbox): skip dockerfile RUN replay for prebuilt task images
-
-**xlang-ai/OSWorld**
-
-- [#687](https://github.com/xlang-ai/OSWorld/pull/687) fix(calc): read single absolute cells in conditional formatting formulas
-- [#686](https://github.com/xlang-ai/OSWorld/pull/686) fix(gimp): only crop to visible content in check_image_size when ignore_transparent is set
 
 **allenai/open-instruct**
 
@@ -157,6 +156,10 @@ Merged upstream: **8** across **5** projects. In review: **26** across **18** pr
 **thinking-machines-lab/tinker-cookbook**
 
 - [#994](https://github.com/thinking-machines-lab/tinker-cookbook/pull/994) fix(eval): shuffle GPQA choices so the answer is not always A
+
+**xlang-ai/OSWorld**
+
+- [#686](https://github.com/xlang-ai/OSWorld/pull/686) fix(gimp): only crop to visible content in check_image_size when ignore_transparent is set
 
 <sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>
 
