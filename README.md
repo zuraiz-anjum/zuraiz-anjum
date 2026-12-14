@@ -46,7 +46,7 @@ Most of these are graders or eval harnesses scoring something wrong, quietly. Me
 | [LiteLLM #44230](https://github.com/BerriAI/litellm/pull/44230) | Streams where the provider sent no usage were logged at 0 tokens and $0, so spend tracking undercounted that traffic. A regression from [#42323](https://github.com/BerriAI/litellm/pull/42323). |
 
 <!-- UPSTREAM:START -->
-Merged upstream: **9** across **6** projects. In review: **25** across **18** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **10** across **6** projects. In review: **24** across **17** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -59,6 +59,11 @@ Merged upstream: **9** across **6** projects. In review: **25** across **18** pr
 - [#1572](https://github.com/openenv/OpenEnv/pull/1572) fix(julia_env): match dangerous calls on a word boundary
 - [#1570](https://github.com/openenv/OpenEnv/pull/1570) fix(tbench2_env): treat a nan or inf reward.txt as no verdict
 - [#1569](https://github.com/openenv/OpenEnv/pull/1569) fix(finqa_env): strip the year label before the percentage points fallback
+
+**xlang-ai/OSWorld**
+
+- [#687](https://github.com/xlang-ai/OSWorld/pull/687) fix(calc): read single absolute cells in conditional formatting formulas
+- [#686](https://github.com/xlang-ai/OSWorld/pull/686) fix(gimp): only crop to visible content in check_image_size when ignore_transparent is set
 
 **BerriAI/litellm**
 
@@ -75,10 +80,6 @@ Merged upstream: **9** across **6** projects. In review: **25** across **18** pr
 **preferencemodel/karotte**
 
 - [#141](https://github.com/preferencemodel/karotte/pull/141) Anchor the RegexJudge examples to the end of the reply
-
-**xlang-ai/OSWorld**
-
-- [#687](https://github.com/xlang-ai/OSWorld/pull/687) fix(calc): read single absolute cells in conditional formatting formulas
 
 #### In review
 
@@ -156,10 +157,6 @@ Merged upstream: **9** across **6** projects. In review: **25** across **18** pr
 **thinking-machines-lab/tinker-cookbook**
 
 - [#994](https://github.com/thinking-machines-lab/tinker-cookbook/pull/994) fix(eval): shuffle GPQA choices so the answer is not always A
-
-**xlang-ai/OSWorld**
-
-- [#686](https://github.com/xlang-ai/OSWorld/pull/686) fix(gimp): only crop to visible content in check_image_size when ignore_transparent is set
 
 <sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>
 
