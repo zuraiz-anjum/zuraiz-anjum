@@ -46,7 +46,7 @@ Most of these are graders or eval harnesses scoring something wrong, quietly. Me
 | [LiteLLM #44230](https://github.com/BerriAI/litellm/pull/44230) | Streams where the provider sent no usage were logged at 0 tokens and $0, so spend tracking undercounted that traffic. A regression from [#42323](https://github.com/BerriAI/litellm/pull/42323). |
 
 <!-- UPSTREAM:START -->
-Merged upstream: **10** across **6** projects. In review: **24** across **17** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **10** across **6** projects. In review: **23** across **16** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -137,10 +137,6 @@ Merged upstream: **10** across **6** projects. In review: **24** across **17** p
 **livekit/agents**
 
 - [#8420](https://github.com/livekit/agents/pull/8420) fix(evals): count errored judges as not passed in JudgeGroup
-
-**mlflow/mlflow**
-
-- [#27541](https://github.com/mlflow/mlflow/pull/27541) Fix RAGAS `ToolCallAccuracy` and `ToolCallF1` ignoring tool calls with no arguments
 
 **SalesforceAIResearch/CRMArena**
 
