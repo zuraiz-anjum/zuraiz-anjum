@@ -3,7 +3,7 @@
 I build RL environments for AI agents and the graders that score them.
 Most of my work is making sure a pass means the task was actually done.
 
-**Available now** for contract or full-time work, remote (UTC+5). zuraizwork@gmail.com
+**Open to** fellowship, contract or full-time work. Remote, on US Pacific hours. zuraizwork@gmail.com
 
 A grader that a model can talk into a 1. A forecast that looks fine until the data shifts, or a research agent that answers confidently from the wrong source. None of these crash. They return a wrong answer that looks right, and someone ships it. That is the bug I go looking for.
 
@@ -11,7 +11,7 @@ A grader that a model can talk into a 1. A forecast that looks fine until the da
 
 **Environments**
 
-Through July 2026 I built long-horizon environments for an AI training-data company. Each one gives an agent a real public dataset (energy registers, weather stations, mine safety filings, bike docks, exoplanet catalogs), a broken or unfinished pipeline, and a job that takes a hundred or so tool calls to finish properly. A verifier in a Docker sandbox scores the result against data the agent never sees.
+Since July 2026 I've been building long-horizon environments for an AI training-data company, and I lead a pod of trainers whose tasks I review against the client's acceptance bar before they ship. Each environment gives an agent a real public dataset (energy registers, weather stations, mine safety filings, bike docks, exoplanet catalogs), a broken or unfinished pipeline, and a job that takes a hundred or so tool calls to finish properly. A verifier in its own container scores the result by value against data the agent never sees. Every task ships with a reference solution, two independent alternates that must pass, and a set of negative controls (a do-nothing agent, known shortcuts, planted rewards) that must all score 0. Then it is calibrated against frontier models until it lands in a target pass band.
 
 The hard part is the grader. I attack my own verifiers before anyone else does: stale or planted reward files, processes left running after the episode, outputs that only look right on the visible split, answers that can be recalled instead of worked out. Then I read the agent trajectories to see why attempts passed or failed, and change the task until a pass means what it should. The client's code stays private. The method is public in grader-redteam below.
 
@@ -36,10 +36,16 @@ I keep a hardened grader for a deliberately tiny task. Get it to award a 1 witho
 
 **Bugs I caught upstream**
 
-Most of these are graders or eval harnesses scoring something wrong, quietly. Merged so far:
+Most of these are graders or eval harnesses scoring something wrong, quietly, including two in OSWorld's computer-use checkers. Merged so far:
 
 | fix | what was wrong |
 |:--|:--|
+| [OSWorld #687](https://github.com/xlang-ai/OSWorld/pull/687) | The Calc checker for conditional formatting crashed on any rule that points at one fixed cell, like `A1>$C$1`. `re.findall` returns empty strings, not `None`, so the single-cell branch never ran and those workbooks could not be scored at all. |
+| [OSWorld #686](https://github.com/xlang-ai/OSWorld/pull/686) | An operator precedence slip in the GIMP image size check cropped any image with a transparent color key to its opaque pixels, even when the task did not ask for that. A correct 128x128 resize could score 0. |
+| [OpenEnv #1580](https://github.com/openenv/OpenEnv/pull/1580) | The coding tools environment ran its verify commands and read the reward file through the agent's notebook kernel, so the score depended on whatever state the agent left behind. Verification now runs as separate sandbox processes. |
+| [opik #9503](https://github.com/comet-ml/opik/pull/9503) | `evaluate_on_dict_items` crashed on any item with its own `id`, which is exactly the shape `Dataset.get_items()` returns. The item's own id now wins over the placeholder. |
+| [karotte #141](https://github.com/preferencemodel/karotte/pull/141) | The documented `RegexJudge` patterns matched the answer anywhere in the reply, so a reply listing several answers scored 1. The patterns are now anchored to the end of the reply. |
+| [Gymnasium #1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) | `generate_random_map` looped forever for `size=1` or `p=0`, because no valid path can exist. It now raises a clear error, and seeded maps for valid arguments are unchanged. |
 | [OpenEnv #1572](https://github.com/openenv/OpenEnv/pull/1572) | The Julia environment's safety filter matched `rm(` inside `norm(` and `transform(`, so ordinary numeric code got penalized as dangerous. It now matches whole calls only. |
 | [OpenEnv #1570](https://github.com/openenv/OpenEnv/pull/1570) | A terminal-bench `reward.txt` holding `nan` or `inf` finished the episode as a success with no reward. Now it counts as no verdict, like an empty file. |
 | [OpenEnv #1569](https://github.com/openenv/OpenEnv/pull/1569) | FinQA's percentage fallback never stripped labels like `2023:`, so a correct labelled answer scored 0. |
