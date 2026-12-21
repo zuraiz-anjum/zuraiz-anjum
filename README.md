@@ -52,7 +52,7 @@ Most of these are graders or eval harnesses scoring something wrong, quietly, in
 | [LiteLLM #44230](https://github.com/BerriAI/litellm/pull/44230) | Streams where the provider sent no usage were logged at 0 tokens and $0, so spend tracking undercounted that traffic. A regression from [#42323](https://github.com/BerriAI/litellm/pull/42323). |
 
 <!-- UPSTREAM:START -->
-Merged upstream: **10** across **6** projects. In review: **23** across **16** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **10** across **6** projects. In review: **48** across **32** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -97,10 +97,40 @@ Merged upstream: **10** across **6** projects. In review: **23** across **16** p
 - [#5760](https://github.com/NVIDIA-NeMo/Gym/pull/5760) fix(trajectory): export cached input tokens from the live transcript
 - [#5733](https://github.com/NVIDIA-NeMo/Gym/pull/5733) feat(harbor): let a dataset name the reward.json key that is the score
 
+**Agenta-AI/agenta**
+
+- [#9061](https://github.com/Agenta-AI/agenta/pull/9061) fix(sdk): compare JSON booleans as true/false in the match evaluator
+- [#9060](https://github.com/Agenta-AI/agenta/pull/9060) fix(sdk): compare empty lists and objects in the JSON diff evaluator
+
+**Azure/azure-sdk-for-python**
+
+- [#50487](https://github.com/Azure/azure-sdk-for-python/pull/50487) [azure-ai-evaluation] Accept int thresholds in RougeScoreEvaluator
+- [#50486](https://github.com/Azure/azure-sdk-for-python/pull/50486) [azure-ai-evaluation] Aggregate defect rates for every details column
+
+**BerriAI/litellm**
+
+- [#60117](https://github.com/BerriAI/litellm/pull/60117) fix(cost): read decimal parameter counts when bucketing Together AI models by size
+- [#50442](https://github.com/BerriAI/litellm/pull/50442) fix(cost): price a non-streamed reply without usage from counted tokens
+
+**EvolvingLMMs-Lab/lmms-eval**
+
+- [#1979](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1979) fix(vocalsound): score the class the reply names first, as a whole word
+- [#1977](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1977) fix(csbench): ask for one of A, B, C or D in the four-option MCQ prompt
+
 **letta-ai/letta-evals**
 
 - [#358](https://github.com/letta-ai/letta-evals/pull/358) fix(visualization): Count errors across all runs in the overall summary
 - [#357](https://github.com/letta-ai/letta-evals/pull/357) fix(extractors): Make pattern group mean the same thing with search_all
+
+**open-compass/opencompass**
+
+- [#2854](https://github.com/open-compass/opencompass/pull/2854) [Fix] Stop at the decimal point in the LEval GSM100 answer postprocessor
+- [#2853](https://github.com/open-compass/opencompass/pull/2853) [Fix] Match crowspairs A/B fallback only on standalone letters
+
+**open-thought/reasoning-gym**
+
+- [#620](https://github.com/open-thought/reasoning-gym/pull/620) Fix knight_swap impossible puzzles that are solvable on the shown board
+- [#619](https://github.com/open-thought/reasoning-gym/pull/619) Keep the time and UTC offset in time_intervals weekday datetimes
 
 **PrimeIntellect-ai/verifiers**
 
@@ -112,13 +142,36 @@ Merged upstream: **10** across **6** projects. In review: **23** across **16** p
 - [#950](https://github.com/rllm-org/rllm/pull/950) fix(eval): do not read the next word as the MCQ answer letter
 - [#792](https://github.com/rllm-org/rllm/pull/792) fix(sandbox): skip dockerfile RUN replay for prebuilt task images
 
+**ServiceNow/BrowserGym**
+
+- [#450](https://github.com/ServiceNow/BrowserGym/pull/450) fix(webarenalite): make task 81 must_include a list
+- [#449](https://github.com/ServiceNow/BrowserGym/pull/449) fix(webarenalite): split /OR/ alternatives in string_match must_include
+
+**truera/trulens**
+
+- [#3221](https://github.com/truera/trulens/pull/3221) fix(feedback): subtract min_score_val when normalizing comprehensiveness ratings
+- [#3220](https://github.com/truera/trulens/pull/3220) fix(feedback): reject NaN and Infinity in SchemaValidator
+
+**xlang-ai/OSWorld**
+
+- [#877](https://github.com/xlang-ai/OSWorld/pull/877) fix(slides): measure the unbulleted continuation line at marL + indent in a669ef01
+- [#876](https://github.com/xlang-ai/OSWorld/pull/876) fix(gimp): ignore alpha when measuring a contrast increase
+
 **allenai/open-instruct**
 
 - [#2212](https://github.com/allenai/open-instruct/pull/2212) Fix ReSearchVerifierF1 format check for responses with one finish tag
 
-**BerriAI/litellm**
+**allenai/reward-bench**
 
-- [#50442](https://github.com/BerriAI/litellm/pull/50442) fix(cost): price a non-streamed reply without usage from counted tokens
+- [#314](https://github.com/allenai/reward-bench/pull/314) Prometheus judge: "[RESULT] A." or "[RESULT] (A)" is scored as an error (`process_judgement` reads the last character)
+
+**areal-project/AReaL**
+
+- [#2209](https://github.com/areal-project/AReaL/pull/2209) fix(reward): compare CLEVR counts by value, not by string
+
+**Arize-ai/phoenix**
+
+- [#19007](https://github.com/Arize-ai/phoenix/pull/19007) fix(evals-ts): reject a non-finite beta in the precision, recall and F-score evaluators
 
 **bespokelabsai/AutoResearchExam**
 
@@ -132,6 +185,22 @@ Merged upstream: **10** across **6** projects. In review: **23** across **16** p
 
 - [#48](https://github.com/collinear-ai/yc-bench/pull/48) fix: start each episode with a fresh conversation in multi-episode runs
 
+**comet-ml/opik**
+
+- [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
+
+**EleutherAI/lm-evaluation-harness**
+
+- [#4934](https://github.com/EleutherAI/lm-evaluation-harness/pull/4934) fix(aime): accept zero-padded integer answers
+
+**facebookresearch/meta-agents-research-environments**
+
+- [#151](https://github.com/facebookresearch/meta-agents-research-environments/pull/151) Treat a missing and an empty phone number as equal in phone_number_checker
+
+**Giskard-AI/giskard-oss**
+
+- [#3104](https://github.com/Giskard-AI/giskard-oss/pull/3104) fix(checks): case-fold text in StringMatching when case_sensitive=False 🤖🤖🤖🤖
+
 **harbor-framework/harbor**
 
 - [#4160](https://github.com/harbor-framework/harbor/pull/4160) fix(rewardkit): score unreadable CSV and xlsx files instead of aborting
@@ -144,17 +213,21 @@ Merged upstream: **10** across **6** projects. In review: **23** across **16** p
 
 - [#8420](https://github.com/livekit/agents/pull/8420) fix(evals): count errored judges as not passed in JudgeGroup
 
+**microsoft/agent-lightning**
+
+- [#734](https://github.com/microsoft/agent-lightning/pull/734) fix(examples): parse thousands separators in the Calc-X reward
+
+**openenv/OpenEnv**
+
+- [#1896](https://github.com/openenv/OpenEnv/pull/1896) fix(repl_env): run the code on the last allowed step
+
+**promptfoo/promptfoo**
+
+- [#13431](https://github.com/promptfoo/promptfoo/pull/13431) fix(matchers): fall back to the verdict for non-numeric rubric scores
+
 **SalesforceAIResearch/CRMArena**
 
 - [#32](https://github.com/SalesforceAIResearch/CRMArena/pull/32) fix(evaluator): import re for the judge reply fallback parser
-
-**SapienzaNLP/ita-bench**
-
-- [#2](https://github.com/SapienzaNLP/ita-bench/pull/2) fix(truthful_qa): score mc1 against the index of the true answer
-
-**supermemoryai/memorybench**
-
-- [#102](https://github.com/supermemoryai/memorybench/pull/102) fix(zep): judge Zep with the same prompts as every other provider
 
 **thinking-machines-lab/tinker-cookbook**
 
