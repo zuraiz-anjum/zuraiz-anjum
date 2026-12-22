@@ -7,11 +7,13 @@ import collections
 import json
 import os
 import pathlib
+import re
 import urllib.parse
 import urllib.request
 
 USER = "zuraiz-anjum"
 README = pathlib.Path(__file__).resolve().parent.parent / "README.md"
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]")
 START, END = "<!-- UPSTREAM:START -->", "<!-- UPSTREAM:END -->"
 
 
@@ -47,7 +49,7 @@ def lines(items, newest_first=True):
     for repo, prs in grouped(items):
         out.append(f"**{repo}**\n")
         for pr in sorted(prs, key=lambda p: p["number"], reverse=newest_first):
-            title = pr["title"].replace("|", "/").strip()
+            title = " ".join(EMOJI.sub("", pr["title"]).replace("|", "/").split())
             out.append(f"- [#{pr['number']}]({pr['html_url']}) {title}")
         out.append("")
     return out
