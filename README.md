@@ -54,7 +54,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [karotte #141](https://github.com/preferencemodel/karotte/pull/141) | The documented `RegexJudge` patterns matched the answer anywhere in the reply, so a reply listing several answers scored 1. |
 
 <!-- UPSTREAM:START -->
-Merged upstream: **12** across **6** projects. In review: **46** across **31** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **12** across **6** projects. In review: **53** across **38** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -168,6 +168,10 @@ Merged upstream: **12** across **6** projects. In review: **46** across **31** p
 
 - [#2209](https://github.com/areal-project/AReaL/pull/2209) fix(reward): compare CLEVR counts by value, not by string
 
+**Arize-ai/openinference**
+
+- [#4861](https://github.com/Arize-ai/openinference/pull/4861) fix(openllmetry): read token counts from OpenLLMetry 0.55+ usage keys
+
 **Arize-ai/phoenix**
 
 - [#19007](https://github.com/Arize-ai/phoenix/pull/19007) fix(evals-ts): reject a non-finite beta in the precision, recall and F-score evaluators
@@ -187,6 +191,14 @@ Merged upstream: **12** across **6** projects. In review: **46** across **31** p
 **comet-ml/opik**
 
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
+
+**confident-ai/deepeval**
+
+- [#4258](https://github.com/confident-ai/deepeval/pull/4258) fix(evaluate): report span results as passed when their metrics pass
+
+**e2b-dev/E2B**
+
+- [#2313](https://github.com/e2b-dev/E2B/pull/2313) fix(sdk): match long process names in waitForProcess and wait_for_process
 
 **EleutherAI/lm-evaluation-harness**
 
@@ -216,6 +228,14 @@ Merged upstream: **12** across **6** projects. In review: **46** across **31** p
 
 - [#734](https://github.com/microsoft/agent-lightning/pull/734) fix(examples): parse thousands separators in the Calc-X reward
 
+**Mirascope/mirascope**
+
+- [#3125](https://github.com/Mirascope/mirascope/pull/3125) fix(llm): keep tool calls that start inside the format tool in streams()
+
+**mozilla-ai/any-llm**
+
+- [#1832](https://github.com/mozilla-ai/any-llm/pull/1832) fix(openrouter): stop forwarding reasoning as a create() kwarg
+
 **openenv/OpenEnv**
 
 - [#1896](https://github.com/openenv/OpenEnv/pull/1896) fix(repl_env): run the code on the last allowed step
@@ -224,6 +244,10 @@ Merged upstream: **12** across **6** projects. In review: **46** across **31** p
 
 - [#13431](https://github.com/promptfoo/promptfoo/pull/13431) fix(matchers): fall back to the verdict for non-numeric rubric scores
 
+**rhesis-ai/rhesis**
+
+- [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
+
 **SalesforceAIResearch/CRMArena**
 
 - [#32](https://github.com/SalesforceAIResearch/CRMArena/pull/32) fix(evaluator): import re for the judge reply fallback parser
@@ -231,6 +255,10 @@ Merged upstream: **12** across **6** projects. In review: **46** across **31** p
 **thinking-machines-lab/tinker-cookbook**
 
 - [#994](https://github.com/thinking-machines-lab/tinker-cookbook/pull/994) fix(eval): shuffle GPQA choices so the answer is not always A
+
+**traceloop/openllmetry**
+
+- [#4985](https://github.com/traceloop/openllmetry/pull/4985) fix(litellm): record image URLs passed as a plain string
 
 <sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>
 
