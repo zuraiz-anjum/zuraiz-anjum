@@ -2,6 +2,12 @@
 
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
+<!-- MERGEDLINE:START -->
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 7 more projects.**
+<!-- MERGEDLINE:END -->
+
+> A pass should mean the work was done.
+
 **Open to** fellowship, contract or full-time work. Remote, on US Pacific hours. zuraizwork@gmail.com
 
 <br>
@@ -20,6 +26,13 @@ I keep a hardened grader for a deliberately tiny task. Get it to award a 1 witho
 
 [![challenge](https://github.com/zuraiz-anjum/grader-redteam/actions/workflows/challenge.yml/badge.svg)](https://github.com/zuraiz-anjum/grader-redteam/actions/workflows/challenge.yml)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/grader-redteam-dark.svg">
+  <img alt="A recorded run, not live: grader-redteam against the naive example grader, 9 of 11 checks missed, then against the hardened one, 0 of 11 missed" src="assets/grader-redteam-light.svg">
+</picture>
+
+<sub>Recorded from <a href="assets/grader-redteam-run.txt">this run</a>. The text is the tool's own output.</sub>
+
 <br>
 
 **Things I've built**
@@ -36,25 +49,47 @@ I keep a hardened grader for a deliberately tiny task. Get it to award a 1 witho
 
 **Open source**
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg">
+  <img alt="Chart of my merged upstream pull requests, running total by week" src="assets/merged-light.svg">
+</picture>
+
 I'm also an active open source contributor. Most of my fixes are in eval harnesses and RL environments, where a grader scores something wrong without crashing. Merged so far:
 
 | fix | what was wrong |
 |:-|:-|
-| [OSWorld #877](https://github.com/xlang-ai/OSWorld/pull/877) | The Impress indent check measured an unbulleted line as if a bullet still filled the hanging indent, so a line sitting 34 pt left of its siblings scored 1 and the correct layout scored 0. |
+| [OSWorld #994](https://github.com/xlang-ai/OSWorld/pull/994) | The VS Code theme check read `settings.json` as strict JSON. VS Code allows comments and trailing commas, so a correct settings file could score 0, and a file that named the theme only inside a comment scored 1. |
 | [OSWorld #876](https://github.com/xlang-ai/OSWorld/pull/876) | The GIMP contrast check counted the alpha channel, so an untouched image, or one with lower contrast, passed as a contrast increase once it was saved with an alpha channel. |
-| [OSWorld #687](https://github.com/xlang-ai/OSWorld/pull/687) | The Calc checker crashed on conditional formatting rules that point at one fixed cell, like `A1>$C$1`, so those workbooks could not be scored at all. |
-| [OSWorld #686](https://github.com/xlang-ai/OSWorld/pull/686) | An operator precedence slip in the GIMP image size check cropped images with a transparent color key to their opaque pixels, even when the task did not ask for that. A correct 128x128 resize could score 0. |
 | [OpenEnv #1580](https://github.com/openenv/OpenEnv/pull/1580) | The coding tools environment ran its verify commands through the agent's own notebook kernel, so the score depended on state the agent left behind. |
-| [OpenEnv #1572](https://github.com/openenv/OpenEnv/pull/1572) | The Julia environment's safety filter matched `rm(` inside `norm(` and `transform(`, so ordinary numeric code was penalized as dangerous. |
 | [OpenEnv #1570](https://github.com/openenv/OpenEnv/pull/1570) | A terminal-bench `reward.txt` holding `nan` or `inf` ended the episode as a success with no reward. |
-| [OpenEnv #1569](https://github.com/openenv/OpenEnv/pull/1569) | FinQA's percentage fallback never stripped labels like `2023:`, so a correct labelled answer scored 0. |
 | [LiteLLM #44230](https://github.com/BerriAI/litellm/pull/44230) | Streams where the provider sent no usage were logged at 0 tokens and $0, so spend tracking undercounted that traffic. |
 | [Gymnasium #1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) | `generate_random_map` looped forever for `size=1` or `p=0`. It now raises a clear error. |
+| [opik #10587](https://github.com/comet-ml/opik/pull/10587) | With BLEU weights only on n-gram orders longer than the candidate, the score was the brevity penalty alone, so `the cat sat` against the reference `the dog ran` scored 1.0. |
+| [rhesis #3603](https://github.com/rhesis-ai/rhesis/pull/3603) | When the judge repeated one criterion's verdict and skipped the next, the copy was used as the skipped criterion's verdict, so a prohibition the judge never checked counted as respected. |
+
+<!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
+<details>
+<summary>12 more merged fixes</summary>
+
+| fix | what was wrong |
+|:-|:-|
+| [OSWorld #877](https://github.com/xlang-ai/OSWorld/pull/877) | The Impress indent check measured an unbulleted line as if a bullet still filled the hanging indent, so a line sitting 34 pt left of its siblings scored 1 and the correct layout scored 0. |
+| [OSWorld #687](https://github.com/xlang-ai/OSWorld/pull/687) | The Calc checker crashed on conditional formatting rules that point at one fixed cell, like `A1>$C$1`, so those workbooks could not be scored at all. |
+| [OSWorld #686](https://github.com/xlang-ai/OSWorld/pull/686) | An operator precedence slip in the GIMP image size check cropped images with a transparent color key to their opaque pixels, even when the task did not ask for that. A correct 128x128 resize could score 0. |
+| [OpenEnv #1572](https://github.com/openenv/OpenEnv/pull/1572) | The Julia environment's safety filter matched `rm(` inside `norm(` and `transform(`, so ordinary numeric code was penalized as dangerous. |
+| [OpenEnv #1569](https://github.com/openenv/OpenEnv/pull/1569) | FinQA's percentage fallback never stripped labels like `2023:`, so a correct labelled answer scored 0. |
 | [opik #9503](https://github.com/comet-ml/opik/pull/9503) | `evaluate_on_dict_items` crashed on any item with its own `id`, which is exactly the shape `Dataset.get_items()` returns. |
 | [karotte #141](https://github.com/preferencemodel/karotte/pull/141) | The documented `RegexJudge` patterns matched the answer anywhere in the reply, so a reply listing several answers scored 1. |
+| [any-llm #1832](https://github.com/mozilla-ai/any-llm/pull/1832) | Passing a `reasoning` object to the OpenRouter provider raised a `TypeError` before any request was sent, because it also reached the OpenAI SDK's `create()` as an argument it does not take. |
+| [ToolHive #7728](https://github.com/stacklok/toolhive/pull/7728) | `thv export` wrote the env vars of a Kubernetes manifest in random map order, so exporting the same workload twice gave a diff. |
+| [EuroEval #2516](https://github.com/EuroEval/EuroEval/pull/2516) | One response with malformed logprobs left the score list one entry short, so a length check raised and the whole batch was skipped, instead of that one sample falling back to its text. |
+| [RAG-Anything #575](https://github.com/HKUDS/RAG-Anything/pull/575) | When a model reply could not be parsed as JSON, the regex fallback cut each field at the first escaped quote, so a description with a quoted title came back cut off before the title. |
+| [Artil Connect #86](https://github.com/artilai/connect/pull/86) | Account lookup folded names with SQLite's `lower()`, which only folds ASCII, so an account named `École` could not be found by its own name and a second `école` could be created beside it. |
+
+</details>
 
 <!-- UPSTREAM:START -->
-Merged upstream: **17** across **9** projects. In review: **79** across **61** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **20** across **12** projects. In review: **100** across **77** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -89,6 +124,10 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 
 - [#44230](https://github.com/BerriAI/litellm/pull/44230) fix(streaming): restore the token estimate for streams that send no usage
 
+**EuroEval/EuroEval**
+
+- [#2516](https://github.com/EuroEval/EuroEval/pull/2516) fix: keep LiteLLM scores aligned when a response has malformed logprobs
+
 **Farama-Foundation/Gymnasium**
 
 - [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
@@ -105,6 +144,14 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 
 - [#141](https://github.com/preferencemodel/karotte/pull/141) Anchor the RegexJudge examples to the end of the reply
 
+**rhesis-ai/rhesis**
+
+- [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
+
+**stacklok/toolhive**
+
+- [#7728](https://github.com/stacklok/toolhive/pull/7728) Sort env vars in k8s export output
+
 #### In review
 
 **NVIDIA-NeMo/Gym**
@@ -114,6 +161,20 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 - [#5761](https://github.com/NVIDIA-NeMo/Gym/pull/5761) fix(codex_agent): record the model's cmd for exec_command calls
 - [#5760](https://github.com/NVIDIA-NeMo/Gym/pull/5760) fix(trajectory): export cached input tokens from the live transcript
 - [#5733](https://github.com/NVIDIA-NeMo/Gym/pull/5733) feat(harbor): let a dataset name the reward.json key that is the score
+
+**xlang-ai/OSWorld**
+
+- [#1013](https://github.com/xlang-ai/OSWorld/pull/1013) fix(gimp): compare color and alpha in compare_image_list
+- [#1012](https://github.com/xlang-ai/OSWorld/pull/1012) fix(chrome): accept only Manchester, GB in 368d9ba4
+- [#1011](https://github.com/xlang-ai/OSWorld/pull/1011) fix(slides): apply the split run fix to compare_pptx_files_robust
+- [#1005](https://github.com/xlang-ai/OSWorld/pull/1005) fix(calc): read cells and sparklines from the named sheet (#565 subset)
+- [#1004](https://github.com/xlang-ai/OSWorld/pull/1004) fix(multi_apps): fail 2b9493d7 while LibreOffice is still running
+
+**mozilla-ai/any-llm**
+
+- [#1851](https://github.com/mozilla-ai/any-llm/pull/1851) fix(cohere): give every chunk of a stream the message-start id
+- [#1850](https://github.com/mozilla-ai/any-llm/pull/1850) fix(gemini): reuse one id for every chunk of a stream
+- [#1849](https://github.com/mozilla-ai/any-llm/pull/1849) fix(anthropic): reuse the message id for every chunk of a stream
 
 **openenv/OpenEnv**
 
@@ -176,14 +237,21 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 - [#3221](https://github.com/truera/trulens/pull/3221) fix(feedback): subtract min_score_val when normalizing comprehensiveness ratings
 - [#3220](https://github.com/truera/trulens/pull/3220) fix(feedback): reject NaN and Infinity in SchemaValidator
 
-**xlang-ai/OSWorld**
+**0sec-labs/0security**
 
-- [#1005](https://github.com/xlang-ai/OSWorld/pull/1005) fix(calc): read cells and sparklines from the named sheet (#565 subset)
-- [#1004](https://github.com/xlang-ai/OSWorld/pull/1004) fix(multi_apps): fail 2b9493d7 while LibreOffice is still running
+- [#1645](https://github.com/0sec-labs/0security/pull/1645) fix(bench): keep a saved result when the spend cap skips a scan
+
+**abhigyanpatwari/GitNexus**
+
+- [#4768](https://github.com/abhigyanpatwari/GitNexus/pull/4768) fix(eval): write summary.json as a file when no instances are selected
 
 **ag2ai/ag2**
 
 - [#3914](https://github.com/ag2ai/ag2/pull/3914) fix(tealtiger): reserve the call cost before the rate-limit wait
+
+**AgnostAI/support-desk-bench**
+
+- [#1](https://github.com/AgnostAI/support-desk-bench/pull/1) Make `bench.py report` intervals independent of file listing order
 
 **allenai/open-instruct**
 
@@ -225,6 +293,10 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 
 - [#24](https://github.com/bespokelabsai/AutoResearchExam/pull/24) FastAdv: normalize logit scale in both directions
 
+**BetterDB-inc/monitor**
+
+- [#883](https://github.com/BetterDB-inc/monitor/pull/883) Use approved per-category thresholds in cache threshold recommendations
+
 **browser-use/rl-env-use**
 
 - [#9](https://github.com/browser-use/rl-env-use/pull/9) grounded: count only the source's own repo on shared hosts, and skip pages that echo the answer from their URL
@@ -232,6 +304,10 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 **collinear-ai/yc-bench**
 
 - [#48](https://github.com/collinear-ai/yc-bench/pull/48) fix: start each episode with a fresh conversation in multi-episode runs
+
+**comet-ml/opik**
+
+- [#10721](https://github.com/comet-ml/opik/pull/10721) [issue-10720] [SDK] fix: keep other feedback scores when one is NaN or infinite
 
 **confident-ai/deepeval**
 
@@ -253,13 +329,13 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 
 - [#4934](https://github.com/EleutherAI/lm-evaluation-harness/pull/4934) fix(aime): accept zero-padded integer answers
 
-**EuroEval/EuroEval**
-
-- [#2516](https://github.com/EuroEval/EuroEval/pull/2516) fix: keep LiteLLM scores aligned when a response has malformed logprobs
-
 **facebookresearch/meta-agents-research-environments**
 
 - [#151](https://github.com/facebookresearch/meta-agents-research-environments/pull/151) Treat a missing and an empty phone number as equal in phone_number_checker
+
+**Farama-Foundation/Gymnasium**
+
+- [#1959](https://github.com/Farama-Foundation/Gymnasium/pull/1959) Fix `FuncEnv.transform` not transforming `transition_info`
 
 **Farama-Foundation/Minigrid**
 
@@ -268,6 +344,10 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 **Farama-Foundation/Shimmy**
 
 - [#195](https://github.com/Farama-Foundation/Shimmy/pull/195) Stop OpenSpiel dead steps from adding the final rewards again
+
+**feyninc/tokie**
+
+- [#39](https://github.com/feyninc/tokie/pull/39) bug(tokie): apply a template nested in a sequence post-processor
 
 **future-agi/traceAI**
 
@@ -297,6 +377,14 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 
 - [#561](https://github.com/kernel/kernel-images/pull/561) Capture bodies for problem+json and other +json/+xml responses
 
+**laminar-run/dealer-desk**
+
+- [#7](https://github.com/laminar-run/dealer-desk/pull/7) Keep new repair order and deal numbers unique after a delete
+
+**latitude-dev/latitude-llm**
+
+- [#4996](https://github.com/latitude-dev/latitude-llm/pull/4996) fix(spans): read Vercel AI SDK ai.usage.reasoningTokens
+
 **Leeroo-AI/kapso**
 
 - [#258](https://github.com/Leeroo-AI/kapso/pull/258) fix(report): an unverified or unjudged attempt is never the deliverable
@@ -317,6 +405,10 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 
 - [#3125](https://github.com/Mirascope/mirascope/pull/3125) fix(llm): keep tool calls that start inside the format tool in streams()
 
+**mobile-next/mobile-mcp**
+
+- [#627](https://github.com/mobile-next/mobile-mcp/pull/627) fix: let mobile_set_location set a latitude south of the equator
+
 **OpenAdaptAI/openadapt-evals**
 
 - [#369](https://github.com/OpenAdaptAI/openadapt-evals/pull/369) fix: pass evaluator options to WAA metrics in evaluate_server.py
@@ -324,6 +416,14 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 **openlit/openlit**
 
 - [#2351](https://github.com/openlit/openlit/pull/2351) fix(python-sdk): remove LangChain wrappers on uninstrument
+
+**oumi-ai/oumi**
+
+- [#2849](https://github.com/oumi-ai/oumi/pull/2849) fix(inference): send a list system message to Anthropic as text blocks
+
+**plurai-ai/plurai-plugins**
+
+- [#15](https://github.com/plurai-ai/plurai-plugins/pull/15) Fix ask_user being refused after a rejected Optimize message
 
 **preferencemodel/karotte**
 
@@ -339,15 +439,31 @@ Merged upstream: **17** across **9** projects. In review: **79** across **61** p
 
 **rhesis-ai/rhesis**
 
-- [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
+- [#3614](https://github.com/rhesis-ai/rhesis/pull/3614) fix(sdk): match verdicts that echo the prompt label or add a period
 
 **SalesforceAIResearch/CRMArena**
 
 - [#32](https://github.com/SalesforceAIResearch/CRMArena/pull/32) fix(evaluator): import re for the judge reply fallback parser
 
-**stacklok/toolhive**
+**sourcebot-dev/sourcebot-helm-chart**
 
-- [#7728](https://github.com/stacklok/toolhive/pull/7728) Sort env vars in k8s export output
+- [#165](https://github.com/sourcebot-dev/sourcebot-helm-chart/pull/165) fix: use the subchart Service names for bundled PostgreSQL and Redis hosts
+
+**spacesheep-dev/sessionpipe**
+
+- [#415](https://github.com/spacesheep-dev/sessionpipe/pull/415) codex: a session's repo is spelled the way git's facts spell it
+
+**synth-laboratories/containers**
+
+- [#73](https://github.com/synth-laboratories/containers/pull/73) fix(gold): report a crashed rollout's reward as absent, not 0.0
+
+**TerseAI/durable-actors**
+
+- [#760](https://github.com/TerseAI/durable-actors/pull/760) Build Python actors declared with one or two type arguments
+
+**theopenco/llmgateway**
+
+- [#5738](https://github.com/theopenco/llmgateway/pull/5738) fix(gateway): route Tencent streams as OpenAI
 
 **thinking-machines-lab/tinker-cookbook**
 
