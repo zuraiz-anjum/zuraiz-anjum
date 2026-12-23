@@ -54,12 +54,20 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [karotte #141](https://github.com/preferencemodel/karotte/pull/141) | The documented `RegexJudge` patterns matched the answer anywhere in the reply, so a reply listing several answers scored 1. |
 
 <!-- UPSTREAM:START -->
-Merged upstream: **12** across **6** projects. In review: **53** across **38** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **17** across **9** projects. In review: **79** across **61** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
 
 #### Merged
+
+**xlang-ai/OSWorld**
+
+- [#994](https://github.com/xlang-ai/OSWorld/pull/994) fix(vscode): score JSONC settings in compare_config
+- [#877](https://github.com/xlang-ai/OSWorld/pull/877) fix(slides): measure the unbulleted continuation line at marL + indent in a669ef01
+- [#876](https://github.com/xlang-ai/OSWorld/pull/876) fix(gimp): ignore alpha when measuring a contrast increase
+- [#687](https://github.com/xlang-ai/OSWorld/pull/687) fix(calc): read single absolute cells in conditional formatting formulas
+- [#686](https://github.com/xlang-ai/OSWorld/pull/686) fix(gimp): only crop to visible content in check_image_size when ignore_transparent is set
 
 **openenv/OpenEnv**
 
@@ -68,24 +76,30 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 - [#1570](https://github.com/openenv/OpenEnv/pull/1570) fix(tbench2_env): treat a nan or inf reward.txt as no verdict
 - [#1569](https://github.com/openenv/OpenEnv/pull/1569) fix(finqa_env): strip the year label before the percentage points fallback
 
-**xlang-ai/OSWorld**
+**comet-ml/opik**
 
-- [#877](https://github.com/xlang-ai/OSWorld/pull/877) fix(slides): measure the unbulleted continuation line at marL + indent in a669ef01
-- [#876](https://github.com/xlang-ai/OSWorld/pull/876) fix(gimp): ignore alpha when measuring a contrast increase
-- [#687](https://github.com/xlang-ai/OSWorld/pull/687) fix(calc): read single absolute cells in conditional formatting formulas
-- [#686](https://github.com/xlang-ai/OSWorld/pull/686) fix(gimp): only crop to visible content in check_image_size when ignore_transparent is set
+- [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
+- [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
+
+**artilai/connect**
+
+- [#86](https://github.com/artilai/connect/pull/86) fix(server): find an account by a name with capitals beyond ASCII
 
 **BerriAI/litellm**
 
 - [#44230](https://github.com/BerriAI/litellm/pull/44230) fix(streaming): restore the token estimate for streams that send no usage
 
-**comet-ml/opik**
-
-- [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
-
 **Farama-Foundation/Gymnasium**
 
 - [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
+
+**HKUDS/RAG-Anything**
+
+- [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
+
+**mozilla-ai/any-llm**
+
+- [#1832](https://github.com/mozilla-ai/any-llm/pull/1832) fix(openrouter): stop forwarding reasoning as a create() kwarg
 
 **preferencemodel/karotte**
 
@@ -100,6 +114,12 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 - [#5761](https://github.com/NVIDIA-NeMo/Gym/pull/5761) fix(codex_agent): record the model's cmd for exec_command calls
 - [#5760](https://github.com/NVIDIA-NeMo/Gym/pull/5760) fix(trajectory): export cached input tokens from the live transcript
 - [#5733](https://github.com/NVIDIA-NeMo/Gym/pull/5733) feat(harbor): let a dataset name the reward.json key that is the score
+
+**openenv/OpenEnv**
+
+- [#1920](https://github.com/openenv/OpenEnv/pull/1920) fix(envs): read reward, done and metadata from the step envelope
+- [#1917](https://github.com/openenv/OpenEnv/pull/1917) fix(cli): make the push base image work on multi-stage Dockerfiles
+- [#1896](https://github.com/openenv/OpenEnv/pull/1896) fix(repl_env): run the code on the last allowed step
 
 **Agenta-AI/agenta**
 
@@ -156,6 +176,15 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 - [#3221](https://github.com/truera/trulens/pull/3221) fix(feedback): subtract min_score_val when normalizing comprehensiveness ratings
 - [#3220](https://github.com/truera/trulens/pull/3220) fix(feedback): reject NaN and Infinity in SchemaValidator
 
+**xlang-ai/OSWorld**
+
+- [#1005](https://github.com/xlang-ai/OSWorld/pull/1005) fix(calc): read cells and sparklines from the named sheet (#565 subset)
+- [#1004](https://github.com/xlang-ai/OSWorld/pull/1004) fix(multi_apps): fail 2b9493d7 while LibreOffice is still running
+
+**ag2ai/ag2**
+
+- [#3914](https://github.com/ag2ai/ag2/pull/3914) fix(tealtiger): reserve the call cost before the rate-limit wait
+
 **allenai/open-instruct**
 
 - [#2212](https://github.com/allenai/open-instruct/pull/2212) Fix ReSearchVerifierF1 format check for responses with one finish tag
@@ -163,6 +192,18 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 **allenai/reward-bench**
 
 - [#314](https://github.com/allenai/reward-bench/pull/314) Prometheus judge: "[RESULT] A." or "[RESULT] (A)" is scored as an error (`process_judgement` reads the last character)
+
+**alpic-ai/skybridge**
+
+- [#1183](https://github.com/alpic-ai/skybridge/pull/1183) fix(core): try RFC 8414 path-insertion URLs in OAuth discovery
+
+**apache/burr**
+
+- [#1113](https://github.com/apache/burr/pull/1113) fix(core): use format kwarg in visualize when the path has no suffix
+
+**ArcadeAI/arcade-mcp**
+
+- [#1096](https://github.com/ArcadeAI/arcade-mcp/pull/1096) fix(arcade-tdk): read Graph Retry-After from APIError.response_headers
 
 **areal-project/AReaL**
 
@@ -176,6 +217,10 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 
 - [#19007](https://github.com/Arize-ai/phoenix/pull/19007) fix(evals-ts): reject a non-finite beta in the precision, recall and F-score evaluators
 
+**assafelovic/gpt-researcher**
+
+- [#2586](https://github.com/assafelovic/gpt-researcher/pull/2586) fix(multi-agent): use md2pdf 2.x keywords and require md2pdf>=5.0.0
+
 **bespokelabsai/AutoResearchExam**
 
 - [#24](https://github.com/bespokelabsai/AutoResearchExam/pull/24) FastAdv: normalize logit scale in both directions
@@ -188,29 +233,53 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 
 - [#48](https://github.com/collinear-ai/yc-bench/pull/48) fix: start each episode with a fresh conversation in multi-episode runs
 
-**comet-ml/opik**
-
-- [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
-
 **confident-ai/deepeval**
 
 - [#4258](https://github.com/confident-ai/deepeval/pull/4258) fix(evaluate): report span results as passed when their metrics pass
+
+**dynamiq-ai/dynamiq**
+
+- [#1264](https://github.com/dynamiq-ai/dynamiq/pull/1264) fix(validators): reject NaN and Infinity in ValidJSON
 
 **e2b-dev/E2B**
 
 - [#2313](https://github.com/e2b-dev/E2B/pull/2313) fix(sdk): match long process names in waitForProcess and wait_for_process
 
+**Eigenwise/atomic-agents**
+
+- [#538](https://github.com/Eigenwise/atomic-agents/pull/538) fix(wikipedia): report failed queries instead of empty results
+
 **EleutherAI/lm-evaluation-harness**
 
 - [#4934](https://github.com/EleutherAI/lm-evaluation-harness/pull/4934) fix(aime): accept zero-padded integer answers
+
+**EuroEval/EuroEval**
+
+- [#2516](https://github.com/EuroEval/EuroEval/pull/2516) fix: keep LiteLLM scores aligned when a response has malformed logprobs
 
 **facebookresearch/meta-agents-research-environments**
 
 - [#151](https://github.com/facebookresearch/meta-agents-research-environments/pull/151) Treat a missing and an empty phone number as equal in phone_number_checker
 
+**Farama-Foundation/Minigrid**
+
+- [#622](https://github.com/Farama-Foundation/Minigrid/pull/622) Stop placing the FourRooms agent on a fixed goal
+
+**Farama-Foundation/Shimmy**
+
+- [#195](https://github.com/Farama-Foundation/Shimmy/pull/195) Stop OpenSpiel dead steps from adding the final rewards again
+
+**future-agi/traceAI**
+
+- [#955](https://github.com/future-agi/traceAI/pull/955) fix(fi-instrumentation-otel): strip trailing slash from FI_BASE_URL in eval requests
+
 **Giskard-AI/giskard-oss**
 
 - [#3104](https://github.com/Giskard-AI/giskard-oss/pull/3104) fix(checks): case-fold text in StringMatching when case_sensitive=False
+
+**Halluminate/westworld**
+
+- [#7](https://github.com/Halluminate/westworld/pull/7) fix: drop the leading zero from days in task statement dates
 
 **harbor-framework/harbor**
 
@@ -220,9 +289,25 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 
 - [#837](https://github.com/JudgmentLabs/judgeval/pull/837) fix(evaluation): page through run results and match them to examples by id
 
+**katanemo/plano**
+
+- [#1079](https://github.com/katanemo/plano/pull/1079) fix(cli): read DO cached-read price keys in planoai obs pricing
+
+**kernel/kernel-images**
+
+- [#561](https://github.com/kernel/kernel-images/pull/561) Capture bodies for problem+json and other +json/+xml responses
+
+**Leeroo-AI/kapso**
+
+- [#258](https://github.com/Leeroo-AI/kapso/pull/258) fix(report): an unverified or unjudged attempt is never the deliverable
+
 **livekit/agents**
 
 - [#8420](https://github.com/livekit/agents/pull/8420) fix(evals): count errored judges as not passed in JudgeGroup
+
+**manaflow-ai/cmux**
+
+- [#88015](https://github.com/manaflow-ai/cmux/pull/88015) Stop showing ssh-tmux Claude panes as Running after an API error
 
 **microsoft/agent-lightning**
 
@@ -232,17 +317,25 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 
 - [#3125](https://github.com/Mirascope/mirascope/pull/3125) fix(llm): keep tool calls that start inside the format tool in streams()
 
-**mozilla-ai/any-llm**
+**OpenAdaptAI/openadapt-evals**
 
-- [#1832](https://github.com/mozilla-ai/any-llm/pull/1832) fix(openrouter): stop forwarding reasoning as a create() kwarg
+- [#369](https://github.com/OpenAdaptAI/openadapt-evals/pull/369) fix: pass evaluator options to WAA metrics in evaluate_server.py
 
-**openenv/OpenEnv**
+**openlit/openlit**
 
-- [#1896](https://github.com/openenv/OpenEnv/pull/1896) fix(repl_env): run the code on the last allowed step
+- [#2351](https://github.com/openlit/openlit/pull/2351) fix(python-sdk): remove LangChain wrappers on uninstrument
+
+**preferencemodel/karotte**
+
+- [#216](https://github.com/preferencemodel/karotte/pull/216) Keep the run going when a bash call's arguments are not a JSON object
 
 **promptfoo/promptfoo**
 
 - [#13431](https://github.com/promptfoo/promptfoo/pull/13431) fix(matchers): fall back to the verdict for non-numeric rubric scores
+
+**pydantic/genai-prices**
+
+- [#1104](https://github.com/pydantic/genai-prices/pull/1104) Price deepseek-chat and deepseek-reasoner after DeepSeek ended off-peak pricing
 
 **rhesis-ai/rhesis**
 
@@ -252,13 +345,29 @@ Merged upstream: **12** across **6** projects. In review: **53** across **38** p
 
 - [#32](https://github.com/SalesforceAIResearch/CRMArena/pull/32) fix(evaluator): import re for the judge reply fallback parser
 
+**stacklok/toolhive**
+
+- [#7728](https://github.com/stacklok/toolhive/pull/7728) Sort env vars in k8s export output
+
 **thinking-machines-lab/tinker-cookbook**
 
 - [#994](https://github.com/thinking-machines-lab/tinker-cookbook/pull/994) fix(eval): shuffle GPQA choices so the answer is not always A
 
+**ThousandBirdsInc/chidori**
+
+- [#207](https://github.com/ThousandBirdsInc/chidori/pull/207) sdk/python: get_checkpoint returns the session's input instead of {}
+
 **traceloop/openllmetry**
 
 - [#4985](https://github.com/traceloop/openllmetry/pull/4985) fix(litellm): record image URLs passed as a plain string
+
+**vespa-engine/pyvespa**
+
+- [#1450](https://github.com/vespa-engine/pyvespa/pull/1450) fix: write query_profile_config files in the Vespa Cloud zip
+
+**VRSEN/agency-swarm**
+
+- [#900](https://github.com/VRSEN/agency-swarm/pull/900) fix(tools): apply OpenAPI path-level parameters to each operation
 
 <sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>
 
