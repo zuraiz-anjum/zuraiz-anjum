@@ -95,6 +95,8 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 </details>
 
+Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
+
 <!-- UPSTREAM:START -->
 Merged upstream: **27** across **17** projects.
 
