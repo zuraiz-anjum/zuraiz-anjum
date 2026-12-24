@@ -175,15 +175,15 @@ def main():
     base = f"author:{USER} type:pr -user:{USER}"
     merged = search(base + " is:merged")
     open_ = search(base + " is:open")
-    m_repos, o_repos = len({repo_of(p) for p in merged}), len({repo_of(p) for p in open_})
-    block = [f"Merged upstream: **{len(merged)}** across **{m_repos}** {'project' if m_repos == 1 else 'projects'}. "
-             f"In review: **{len(open_)}** across **{o_repos}** projects. Open ones are proposals until a maintainer merges them.",
+    m_repos = len({repo_of(p) for p in merged})
+    block = [f"Merged upstream: **{len(merged)}** across **{m_repos}** {'project' if m_repos == 1 else 'projects'}.",
              "",
              "<details>",
              "<summary>Every upstream pull request, merged and open</summary>",
              "",
              "#### Merged",
-             ""] + lines(merged) + ["#### In review", ""] + lines(open_) + [
+             ""] + lines(merged) + ["#### In review", "",
+             "Open ones are proposals until a maintainer merges them.", ""] + lines(open_) + [
              "<sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>",
              "",
              "</details>"]

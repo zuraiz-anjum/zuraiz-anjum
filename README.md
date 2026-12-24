@@ -95,7 +95,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 </details>
 
 <!-- UPSTREAM:START -->
-Merged upstream: **26** across **17** projects. In review: **115** across **90** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **26** across **17** projects.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -180,6 +180,8 @@ Merged upstream: **26** across **17** projects. In review: **115** across **90**
 - [#5738](https://github.com/theopenco/llmgateway/pull/5738) fix(gateway): route Tencent streams as OpenAI
 
 #### In review
+
+Open ones are proposals until a maintainer merges them.
 
 **NVIDIA-NeMo/Gym**
 
@@ -505,6 +507,10 @@ Merged upstream: **26** across **17** projects. In review: **115** across **90**
 **promptfoo/promptfoo**
 
 - [#13431](https://github.com/promptfoo/promptfoo/pull/13431) fix(matchers): fall back to the verdict for non-numeric rubric scores
+
+**punkpeye/fastmcp**
+
+- [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
 
 **pydantic/genai-prices**
 
