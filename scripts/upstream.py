@@ -174,16 +174,12 @@ def replace_between(text, start, end, body):
 def main():
     base = f"author:{USER} type:pr -user:{USER}"
     merged = search(base + " is:merged")
-    open_ = search(base + " is:open")
     m_repos = len({repo_of(p) for p in merged})
     block = [f"Merged upstream: **{len(merged)}** across **{m_repos}** {'project' if m_repos == 1 else 'projects'}.",
              "",
              "<details>",
-             "<summary>Every upstream pull request, merged and open</summary>",
-             "",
-             "#### Merged",
-             ""] + lines(merged) + ["#### In review", "",
-             "Open ones are proposals until a maintainer merges them.", ""] + lines(open_) + [
+             "<summary>Every merged upstream pull request</summary>",
+             ""] + lines(merged) + [
              "<sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>",
              "",
              "</details>"]
@@ -201,7 +197,7 @@ def main():
             if write_if_changed(path, chart(points, theme)):
                 changed.append(f"assets/{path.name}")
     if changed:
-        print(f"updated {', '.join(changed)}: {len(merged)} merged, {len(open_)} open")
+        print(f"updated {', '.join(changed)}: {len(merged)} merged")
     else:
         print("no change")
 
