@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 9 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 12 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -89,7 +89,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 </details>
 
 <!-- UPSTREAM:START -->
-Merged upstream: **22** across **14** projects. In review: **112** across **87** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **26** across **17** projects. In review: **115** across **90** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -111,14 +111,15 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 - [#1570](https://github.com/openenv/OpenEnv/pull/1570) fix(tbench2_env): treat a nan or inf reward.txt as no verdict
 - [#1569](https://github.com/openenv/OpenEnv/pull/1569) fix(finqa_env): strip the year label before the percentage points fallback
 
+**artilai/connect**
+
+- [#88](https://github.com/artilai/connect/pull/88) fix(server): list messages by an address with capitals
+- [#86](https://github.com/artilai/connect/pull/86) fix(server): find an account by a name with capitals beyond ASCII
+
 **comet-ml/opik**
 
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
 - [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
-
-**artilai/connect**
-
-- [#86](https://github.com/artilai/connect/pull/86) fix(server): find an account by a name with capitals beyond ASCII
 
 **BerriAI/litellm**
 
@@ -132,6 +133,10 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 
 - [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
 
+**Farama-Foundation/MO-Gymnasium**
+
+- [#206](https://github.com/Farama-Foundation/MO-Gymnasium/pull/206) Add the 18-step enemy-free tour to the resource-gathering Pareto front
+
 **generalaction/emdash**
 
 - [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
@@ -140,9 +145,17 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 
 - [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
 
+**mobile-next/mobile-mcp**
+
+- [#627](https://github.com/mobile-next/mobile-mcp/pull/627) fix: let mobile_set_location set a latitude south of the equator
+
 **mozilla-ai/any-llm**
 
 - [#1832](https://github.com/mozilla-ai/any-llm/pull/1832) fix(openrouter): stop forwarding reasoning as a create() kwarg
+
+**pipecat-ai/pipecat**
+
+- [#7650](https://github.com/pipecat-ai/pipecat/pull/7650) Read "00:00" as "midnight", not "zero o'clock"
 
 **preferencemodel/karotte**
 
@@ -311,6 +324,10 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 
 - [#883](https://github.com/BetterDB-inc/monitor/pull/883) Use approved per-category thresholds in cache threshold recommendations
 
+**brekkylab/backlot**
+
+- [#2114](https://github.com/brekkylab/backlot/pull/2114) gmail: a long run of digits and a unit in a larger:, smaller: or size: value is read as a shorter size is
+
 **browser-use/rl-env-use**
 
 - [#9](https://github.com/browser-use/rl-env-use/pull/9) grounded: count only the source's own repo on shared hosts, and skip pages that echo the answer from their URL
@@ -355,10 +372,6 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 
 - [#622](https://github.com/Farama-Foundation/Minigrid/pull/622) Stop placing the FourRooms agent on a fixed goal
 
-**Farama-Foundation/MO-Gymnasium**
-
-- [#206](https://github.com/Farama-Foundation/MO-Gymnasium/pull/206) Add the 18-step enemy-free tour to the resource-gathering Pareto front
-
 **Farama-Foundation/PettingZoo**
 
 - [#1627](https://github.com/Farama-Foundation/PettingZoo/pull/1627) Fix bombardment_test crash on dict observations with action masks
@@ -379,6 +392,10 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 
 - [#3104](https://github.com/Giskard-AI/giskard-oss/pull/3104) fix(checks): case-fold text in StringMatching when case_sensitive=False
 
+**gotempsh/temps**
+
+- [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
+
 **Halluminate/westworld**
 
 - [#7](https://github.com/Halluminate/westworld/pull/7) fix: drop the leading zero from days in task statement dates
@@ -386,6 +403,14 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 **harbor-framework/harbor**
 
 - [#4160](https://github.com/harbor-framework/harbor/pull/4160) fix(rewardkit): score unreadable CSV and xlsx files instead of aborting
+
+**HarnessRouter/harnessrouter**
+
+- [#997](https://github.com/HarnessRouter/harnessrouter/pull/997) A wait the provider names in minutes and seconds (7m12s) is passed on
+
+**HelixDB/helix-db**
+
+- [#1488](https://github.com/HelixDB/helix-db/pull/1488) fix(python-sdk): raise a Network error for a truncated sync response
 
 **HKUDS/RAG-Anything**
 
@@ -443,10 +468,6 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 
 - [#3125](https://github.com/Mirascope/mirascope/pull/3125) fix(llm): keep tool calls that start inside the format tool in streams()
 
-**mobile-next/mobile-mcp**
-
-- [#627](https://github.com/mobile-next/mobile-mcp/pull/627) fix: let mobile_set_location set a latitude south of the equator
-
 **omnara-ai/omnara**
 
 - [#1088](https://github.com/omnara-ai/omnara/pull/1088) fix(web): carry rounded seconds into minutes in trace durations
@@ -463,13 +484,13 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 
 - [#2849](https://github.com/oumi-ai/oumi/pull/2849) fix(inference): send a list system message to Anthropic as text blocks
 
-**pipecat-ai/pipecat**
-
-- [#7650](https://github.com/pipecat-ai/pipecat/pull/7650) Read "00:00" as "zero hundred", not "zero o'clock"
-
 **plurai-ai/plurai-plugins**
 
 - [#15](https://github.com/plurai-ai/plurai-plugins/pull/15) Fix ask_user being refused after a rejected Optimize message
+
+**PostHog/posthog-python**
+
+- [#1446](https://github.com/PostHog/posthog-python/pull/1446) fix(ai): keep caller token counts on streamed generations
 
 **preferencemodel/karotte**
 
@@ -522,6 +543,10 @@ Merged upstream: **22** across **14** projects. In review: **112** across **87**
 **ThousandBirdsInc/chidori**
 
 - [#207](https://github.com/ThousandBirdsInc/chidori/pull/207) sdk/python: get_checkpoint returns the session's input instead of {}
+
+**traccia-ai/traccia-py**
+
+- [#133](https://github.com/traccia-ai/traccia-py/pull/133) fix(rate-limiter): stop blocking on spans that will be dropped anyway
 
 **traceloop/openllmetry**
 
