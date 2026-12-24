@@ -10,6 +10,8 @@ Right now I lead a small team building RL environments and evals that AI models 
 
 **Open to** fellowship, contract or full-time work. Remote, on US Pacific hours. zuraizwork@gmail.com
 
+**Free grader check:** send me one task and its grader, and I'll try to cheat it. You get what passed within 48 hours.
+
 <br>
 
 **What I'm doing now**
