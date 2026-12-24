@@ -69,7 +69,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>12 more merged fixes</summary>
+<summary>18 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -84,7 +84,13 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [ToolHive #7728](https://github.com/stacklok/toolhive/pull/7728) | `thv export` wrote the env vars of a Kubernetes manifest in random map order, so exporting the same workload twice could give a diff. |
 | [EuroEval #2516](https://github.com/EuroEval/EuroEval/pull/2516) | One response with malformed logprobs left the score list one entry short, so a length check raised and the whole batch was skipped, instead of that one sample falling back to its text. |
 | [RAG-Anything #575](https://github.com/HKUDS/RAG-Anything/pull/575) | When a model reply could not be parsed as JSON, the regex fallback cut each field at the first escaped quote, so a description with a quoted title came back cut off before the title. |
+| [Artil Connect #88](https://github.com/artilai/connect/pull/88) | The message list lowercased the address it was asked to filter by, then compared it exactly with the stored one, so a sender or channel kept with capitals, like the Slack id `G0FRIENDS1`, could not be listed by its own address. The filter now matches an address in any case. |
 | [Artil Connect #86](https://github.com/artilai/connect/pull/86) | Account lookup folded names with SQLite's `lower()`, which only folds ASCII, so an account named `École` could not be found by its own name and a second `école` could be created beside it. |
+| [LLM Gateway #5738](https://github.com/theopenco/llmgateway/pull/5738) | Tencent Cloud had no case in the streaming transform, so every chunk of a Tencent stream logged an unknown provider warning and skipped the finish reason mapping the other OpenAI-compatible providers get. A `sensitive` stop was not reported as `content_filter`. |
+| [Emdash #3846](https://github.com/generalaction/emdash/pull/3846) | The SSH config parser kept trailing comments as part of the value, so `Host work # laptop` listed hosts named `#` and `laptop`, and their hostname still ended in the comment. A negated pattern like `!github.com` was listed as a host too. |
+| [mobile-mcp #627](https://github.com/mobile-next/mobile-mcp/pull/627) | `mobile_set_location` passed the coordinates to mobilecli where it reads flags, so a latitude south of the equator, like `-33.8688`, was taken as a flag and the location was never set. |
+| [MO-Gymnasium #206](https://github.com/Farama-Foundation/MO-Gymnasium/pull/206) | The resource gathering `pareto_front` had no point for the tour that collects both resources without entering an enemy cell. That tour's return beat a listed point at gamma 0.99, so an agent that found it scored outside the known front. |
+| [Pipecat #7650](https://github.com/pipecat-ai/pipecat/pull/7650) | Time normalization read `00:00` as "zero o'clock", so `Open 18:00-00:00` came out as "Open eighteen hundred to zero o'clock". It now reads "midnight". |
 
 </details>
 
