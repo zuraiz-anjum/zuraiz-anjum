@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 7 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 9 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -89,7 +89,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 </details>
 
 <!-- UPSTREAM:START -->
-Merged upstream: **20** across **12** projects. In review: **100** across **77** projects. Open ones are proposals until a maintainer merges them.
+Merged upstream: **22** across **14** projects. In review: **112** across **87** projects. Open ones are proposals until a maintainer merges them.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -132,6 +132,10 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 
 - [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
 
+**generalaction/emdash**
+
+- [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
+
 **HKUDS/RAG-Anything**
 
 - [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
@@ -151,6 +155,10 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 **stacklok/toolhive**
 
 - [#7728](https://github.com/stacklok/toolhive/pull/7728) Sort env vars in k8s export output
+
+**theopenco/llmgateway**
+
+- [#5738](https://github.com/theopenco/llmgateway/pull/5738) fix(gateway): route Tencent streams as OpenAI
 
 #### In review
 
@@ -175,6 +183,12 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 - [#1851](https://github.com/mozilla-ai/any-llm/pull/1851) fix(cohere): give every chunk of a stream the message-start id
 - [#1850](https://github.com/mozilla-ai/any-llm/pull/1850) fix(gemini): reuse one id for every chunk of a stream
 - [#1849](https://github.com/mozilla-ai/any-llm/pull/1849) fix(anthropic): reuse the message id for every chunk of a stream
+
+**OpenAdaptAI/openadapt-evals**
+
+- [#371](https://github.com/OpenAdaptAI/openadapt-evals/pull/371) fix: score WAA tasks that declare no expected in evaluate_server.py
+- [#370](https://github.com/OpenAdaptAI/openadapt-evals/pull/370) fix: run postconfig execute and launch steps in evaluate_server.py
+- [#369](https://github.com/OpenAdaptAI/openadapt-evals/pull/369) fix: pass evaluator options to WAA metrics in evaluate_server.py
 
 **openenv/OpenEnv**
 
@@ -341,6 +355,14 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 
 - [#622](https://github.com/Farama-Foundation/Minigrid/pull/622) Stop placing the FourRooms agent on a fixed goal
 
+**Farama-Foundation/MO-Gymnasium**
+
+- [#206](https://github.com/Farama-Foundation/MO-Gymnasium/pull/206) Add the 18-step enemy-free tour to the resource-gathering Pareto front
+
+**Farama-Foundation/PettingZoo**
+
+- [#1627](https://github.com/Farama-Foundation/PettingZoo/pull/1627) Fix bombardment_test crash on dict observations with action masks
+
 **Farama-Foundation/Shimmy**
 
 - [#195](https://github.com/Farama-Foundation/Shimmy/pull/195) Stop OpenSpiel dead steps from adding the final rewards again
@@ -364,6 +386,14 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 **harbor-framework/harbor**
 
 - [#4160](https://github.com/harbor-framework/harbor/pull/4160) fix(rewardkit): score unreadable CSV and xlsx files instead of aborting
+
+**HKUDS/RAG-Anything**
+
+- [#591](https://github.com/HKUDS/RAG-Anything/pull/591) fix(modalprocessors): parse replies with line breaks inside JSON strings
+
+**InterfazeAI/interfaze-python**
+
+- [#28](https://github.com/InterfazeAI/interfaze-python/pull/28) fix: add the text property to AsyncInterfazeStream
 
 **JudgmentLabs/judgeval**
 
@@ -389,9 +419,17 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 
 - [#258](https://github.com/Leeroo-AI/kapso/pull/258) fix(report): an unverified or unjudged attempt is never the deliverable
 
+**letterstory/letter**
+
+- [#73](https://github.com/letterstory/letter/pull/73) fix(crawl): code blocks keep their indentation
+
 **livekit/agents**
 
 - [#8420](https://github.com/livekit/agents/pull/8420) fix(evals): count errored judges as not passed in JudgeGroup
+
+**maingen/sample-sb-002**
+
+- [#1](https://github.com/maingen/sample-sb-002/pull/1) Leave cost_estimate_usd out of the report when it is not filed
 
 **manaflow-ai/cmux**
 
@@ -409,9 +447,13 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 
 - [#627](https://github.com/mobile-next/mobile-mcp/pull/627) fix: let mobile_set_location set a latitude south of the equator
 
-**OpenAdaptAI/openadapt-evals**
+**omnara-ai/omnara**
 
-- [#369](https://github.com/OpenAdaptAI/openadapt-evals/pull/369) fix: pass evaluator options to WAA metrics in evaluate_server.py
+- [#1088](https://github.com/omnara-ai/omnara/pull/1088) fix(web): carry rounded seconds into minutes in trace durations
+
+**open-compass/VLMEvalKit**
+
+- [#2009](https://github.com/open-compass/VLMEvalKit/pull/2009) fix(mmlongbench-doc): compute overall F1 as the official eval does
 
 **openlit/openlit**
 
@@ -420,6 +462,10 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 **oumi-ai/oumi**
 
 - [#2849](https://github.com/oumi-ai/oumi/pull/2849) fix(inference): send a list system message to Anthropic as text blocks
+
+**pipecat-ai/pipecat**
+
+- [#7650](https://github.com/pipecat-ai/pipecat/pull/7650) Read "00:00" as "zero hundred", not "zero o'clock"
 
 **plurai-ai/plurai-plugins**
 
@@ -453,6 +499,14 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 
 - [#415](https://github.com/spacesheep-dev/sessionpipe/pull/415) codex: a session's repo is spelled the way git's facts spell it
 
+**superloglabs/photon**
+
+- [#3](https://github.com/superloglabs/photon/pull/3) Decode stdin with surrogateescape like log files in detect
+
+**superserve-ai/superserve**
+
+- [#766](https://github.com/superserve-ai/superserve/pull/766) fix(python-sdk): parse any fractional-second length on Python 3.9 and 3.10
+
 **synth-laboratories/containers**
 
 - [#73](https://github.com/synth-laboratories/containers/pull/73) fix(gold): report a crashed rollout's reward as absent, not 0.0
@@ -460,10 +514,6 @@ Merged upstream: **20** across **12** projects. In review: **100** across **77**
 **TerseAI/durable-actors**
 
 - [#760](https://github.com/TerseAI/durable-actors/pull/760) Build Python actors declared with one or two type arguments
-
-**theopenco/llmgateway**
-
-- [#5738](https://github.com/theopenco/llmgateway/pull/5738) fix(gateway): route Tencent streams as OpenAI
 
 **thinking-machines-lab/tinker-cookbook**
 
