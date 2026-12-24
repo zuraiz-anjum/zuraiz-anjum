@@ -69,7 +69,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>18 more merged fixes</summary>
+<summary>19 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -91,6 +91,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [mobile-mcp #627](https://github.com/mobile-next/mobile-mcp/pull/627) | `mobile_set_location` passed the coordinates to mobilecli where it reads flags, so a latitude south of the equator, like `-33.8688`, was taken as a flag and the location was never set. |
 | [MO-Gymnasium #206](https://github.com/Farama-Foundation/MO-Gymnasium/pull/206) | The resource gathering `pareto_front` had no point for the tour that collects both resources without entering an enemy cell. That tour's return beat a listed point at gamma 0.99, so an agent that found it scored outside the known front. |
 | [Pipecat #7650](https://github.com/pipecat-ai/pipecat/pull/7650) | Time normalization read `00:00` as "zero o'clock", so `Open 18:00-00:00` came out as "Open eighteen hundred to zero o'clock". It now reads "midnight". |
+| [rhesis #3614](https://github.com/rhesis-ai/rhesis/pull/3614) | Judge verdicts were matched to criteria on exact text, so a verdict that copied the prompt's `P1.` label or added a final period was not matched to its criterion. A repeated labelled verdict could then be handed to the next criterion, so a prohibition the judge never checked counted as respected. |
 
 </details>
 
