@@ -96,7 +96,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 </details>
 
 <!-- UPSTREAM:START -->
-Merged upstream: **26** across **17** projects.
+Merged upstream: **27** across **17** projects.
 
 <details>
 <summary>Every upstream pull request, merged and open</summary>
@@ -127,6 +127,11 @@ Merged upstream: **26** across **17** projects.
 
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
 - [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
+
+**rhesis-ai/rhesis**
+
+- [#3614](https://github.com/rhesis-ai/rhesis/pull/3614) fix(sdk): match verdicts that echo the prompt label or add a period
+- [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
 
 **BerriAI/litellm**
 
@@ -167,10 +172,6 @@ Merged upstream: **26** across **17** projects.
 **preferencemodel/karotte**
 
 - [#141](https://github.com/preferencemodel/karotte/pull/141) Anchor the RegexJudge examples to the end of the reply
-
-**rhesis-ai/rhesis**
-
-- [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
 
 **stacklok/toolhive**
 
@@ -516,10 +517,6 @@ Open ones are proposals until a maintainer merges them.
 **pydantic/genai-prices**
 
 - [#1104](https://github.com/pydantic/genai-prices/pull/1104) Price deepseek-chat and deepseek-reasoner after DeepSeek ended off-peak pricing
-
-**rhesis-ai/rhesis**
-
-- [#3614](https://github.com/rhesis-ai/rhesis/pull/3614) fix(sdk): match verdicts that echo the prompt label or add a period
 
 **SalesforceAIResearch/CRMArena**
 
