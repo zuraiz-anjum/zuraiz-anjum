@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 12 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 14 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -102,7 +102,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **27** across **17** projects.
+Merged upstream: **29** across **19** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -157,6 +157,10 @@ Merged upstream: **27** across **17** projects.
 
 - [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
 
+**gotempsh/temps**
+
+- [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
+
 **HKUDS/RAG-Anything**
 
 - [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
@@ -176,6 +180,10 @@ Merged upstream: **27** across **17** projects.
 **preferencemodel/karotte**
 
 - [#141](https://github.com/preferencemodel/karotte/pull/141) Anchor the RegexJudge examples to the end of the reply
+
+**punkpeye/fastmcp**
+
+- [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
 
 **stacklok/toolhive**
 
