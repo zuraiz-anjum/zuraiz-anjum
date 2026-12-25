@@ -1,25 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" role="img" aria-labelledby="t">
-<title id="t">Merged upstream pull requests: 40 by the week of 21 Dec 2026</title>
+<title id="t">Merged upstream pull requests: 41 by the week of 21 Dec 2026</title>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
 <text x="44" y="22" font-size="15" font-weight="600" fill="#1f2328">Merged upstream pull requests</text>
 <text x="44" y="40" font-size="12" fill="#59636e">Running total by week, from the GitHub search API</text>
 <line x1="44" y1="220" x2="664" y2="220" stroke="#d1d9e0" stroke-width="1"/>
 <text x="36" y="224" font-size="11" text-anchor="end" fill="#59636e">0</text>
-<line x1="44" y1="179" x2="664" y2="179" stroke="#d1d9e0" stroke-width="1"/>
-<text x="36" y="183" font-size="11" text-anchor="end" fill="#59636e">10</text>
-<line x1="44" y1="138" x2="664" y2="138" stroke="#d1d9e0" stroke-width="1"/>
-<text x="36" y="142" font-size="11" text-anchor="end" fill="#59636e">20</text>
-<line x1="44" y1="97" x2="664" y2="97" stroke="#d1d9e0" stroke-width="1"/>
-<text x="36" y="101" font-size="11" text-anchor="end" fill="#59636e">30</text>
+<line x1="44" y1="187.2" x2="664" y2="187.2" stroke="#d1d9e0" stroke-width="1"/>
+<text x="36" y="191.2" font-size="11" text-anchor="end" fill="#59636e">10</text>
+<line x1="44" y1="154.4" x2="664" y2="154.4" stroke="#d1d9e0" stroke-width="1"/>
+<text x="36" y="158.4" font-size="11" text-anchor="end" fill="#59636e">20</text>
+<line x1="44" y1="121.6" x2="664" y2="121.6" stroke="#d1d9e0" stroke-width="1"/>
+<text x="36" y="125.6" font-size="11" text-anchor="end" fill="#59636e">30</text>
+<line x1="44" y1="88.8" x2="664" y2="88.8" stroke="#d1d9e0" stroke-width="1"/>
+<text x="36" y="92.8" font-size="11" text-anchor="end" fill="#59636e">40</text>
 <line x1="44" y1="56" x2="664" y2="56" stroke="#d1d9e0" stroke-width="1"/>
-<text x="36" y="60" font-size="11" text-anchor="end" fill="#59636e">40</text>
+<text x="36" y="60" font-size="11" text-anchor="end" fill="#59636e">50</text>
 <text x="44" y="238" font-size="11" text-anchor="middle" fill="#59636e">19 Oct</text>
 <text x="181.8" y="238" font-size="11" text-anchor="middle" fill="#59636e">2 Nov</text>
 <text x="319.6" y="238" font-size="11" text-anchor="middle" fill="#59636e">16 Nov</text>
 <text x="457.3" y="238" font-size="11" text-anchor="middle" fill="#59636e">30 Nov</text>
 <text x="664" y="238" font-size="11" text-anchor="middle" fill="#59636e">21 Dec</text>
-<polygon points="44,220 44,215.9 112.9,215.9 181.8,215.9 250.7,199.5 319.6,195.4 388.4,187.2 457.3,187.2 526.2,183.1 595.1,179 664,56 664,220" fill="#0969da" fill-opacity="0.12"/>
-<polyline points="44,215.9 112.9,215.9 181.8,215.9 250.7,199.5 319.6,195.4 388.4,187.2 457.3,187.2 526.2,183.1 595.1,179 664,56" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="664" cy="56" r="4" fill="#0969da"/>
-<text x="674" y="61" font-size="14" font-weight="600" fill="#1f2328">40</text>
+<polygon points="44,220 44,216.7 112.9,216.7 181.8,216.7 250.7,203.6 319.6,200.3 388.4,193.8 457.3,193.8 526.2,190.5 595.1,187.2 664,85.5 664,220" fill="#0969da" fill-opacity="0.12"/>
+<polyline points="44,216.7 112.9,216.7 181.8,216.7 250.7,203.6 319.6,200.3 388.4,193.8 457.3,193.8 526.2,190.5 595.1,187.2 664,85.5" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="664" cy="85.5" r="4" fill="#0969da"/>
+<text x="674" y="90.5" font-size="14" font-weight="600" fill="#1f2328">41</text>
 </svg>

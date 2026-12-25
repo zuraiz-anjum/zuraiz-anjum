@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 22 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 23 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -114,7 +114,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **40** across **27** projects.
+Merged upstream: **41** across **28** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -219,6 +219,10 @@ Merged upstream: **40** across **27** projects.
 **punkpeye/fastmcp**
 
 - [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
+
+**samanhappy/mcphub**
+
+- [#2004](https://github.com/samanhappy/mcphub/pull/2004) fix(openapi): convert boolean exclusive bounds in imported schemas
 
 **SeraphimSerapis/tool-eval-bench**
 
