@@ -71,7 +71,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>23 more merged fixes</summary>
+<summary>26 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -98,6 +98,9 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [Temps #2688](https://github.com/gotempsh/temps/pull/2688) | The generated CLI reference was built from a hand-kept list of command groups, so it covered 32 of the 107 commands that `temps --help` lists. It is now generated from the same program the CLI runs. |
 | [Atomic Agents #538](https://github.com/Eigenwise/atomic-agents/pull/538) | A Wikipedia query that failed came back as an empty result list, the same as a search with no matches. A common slip like `language="jp"` for `ja` returned nothing, and so did a search error sent back as HTTP 200. Each failed query is now reported with its error. |
 | [rhesis #3633](https://github.com/rhesis-ai/rhesis/pull/3633) | Two criteria that differed only by a label or final punctuation, like `Offer a refund` and `Offer a refund?`, turned off label and punctuation matching for the whole contract. A repeated verdict could then stand in again for a prohibition the judge never checked. Now only those two are compared on exact text. |
+| [markstream-vue #888](https://github.com/Simon-He95/markstream-vue/pull/888) | In a diff code block, git's `\ No newline at end of file` line was read as a line of code. It showed up in both the old and the new version, and each side got a final newline it did not have. The marker is now skipped and ends that side without a newline. |
+| [hflow #860](https://github.com/Hebbian-Robotics/hflow/pull/860) | A recording channel that holds protobuf messages showed no fields: `to_arrow()` returned only the timestamp column and `to_numpy()` raised a `KeyError`. The field lookup read `__slots__` first, and protobuf classes inherit one that does not list their fields. Fields are now read from the message descriptor, and repeated numeric fields become list columns. |
+| [Backlot #2114](https://github.com/brekkylab/backlot/pull/2114) | In the Gmail emulator, a size filter such as `larger:` with hundreds of zeros in front of `1M` was dropped from the search, so every message came back. It is now read as the size it is, and a number too large to read gets a 400 error. |
 
 </details>
 
