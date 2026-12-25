@@ -71,7 +71,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>28 more merged fixes</summary>
+<summary>29 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -103,6 +103,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [Backlot #2114](https://github.com/brekkylab/backlot/pull/2114) | In the Gmail emulator, a size filter such as `larger:` with hundreds of zeros in front of `1M` was dropped from the search, so every message came back. It is now read as the size it is, and a number too large to read gets a 400 error. |
 | [OpenLIT #2351](https://github.com/openlit/openlit/pull/2351) | Turning LangChain tracing off did not turn it off. The two `unwrap()` calls looked for an attribute literally named `BaseCallbackManager.__init__`, found nothing and returned. The callback handler stayed in place and the next `instrument()` added a second one, so every run was recorded twice. The calls now name the class and the method separately. |
 | [tool-eval-bench #429](https://github.com/SeraphimSerapis/tool-eval-bench/pull/429) | The MMLU graders skipped a reply that put the answer letter alone on the first line and explained below it. They took the last letter named in the explanation, so `C.` followed by "B is too small" was graded as B. A first line that holds only a label is now read as the answer, with the same guards as before. |
+| [traccia-py #133](https://github.com/traccia-ai/traccia-py/pull/133) | With a span rate limit set, a span that was going to be dropped anyway first held the app's thread for the full 100 ms wait, waking about once a millisecond. The limiter now works out from the token deficit when the next token is due. Past the wait limit the span is dropped at once, otherwise the thread sleeps once for that time. |
 
 </details>
 
