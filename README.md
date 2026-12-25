@@ -71,7 +71,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>26 more merged fixes</summary>
+<summary>28 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -101,6 +101,8 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [markstream-vue #888](https://github.com/Simon-He95/markstream-vue/pull/888) | In a diff code block, git's `\ No newline at end of file` line was read as a line of code. It showed up in both the old and the new version, and each side got a final newline it did not have. The marker is now skipped and ends that side without a newline. |
 | [hflow #860](https://github.com/Hebbian-Robotics/hflow/pull/860) | A recording channel that holds protobuf messages showed no fields: `to_arrow()` returned only the timestamp column and `to_numpy()` raised a `KeyError`. The field lookup read `__slots__` first, and protobuf classes inherit one that does not list their fields. Fields are now read from the message descriptor, and repeated numeric fields become list columns. |
 | [Backlot #2114](https://github.com/brekkylab/backlot/pull/2114) | In the Gmail emulator, a size filter such as `larger:` with hundreds of zeros in front of `1M` was dropped from the search, so every message came back. It is now read as the size it is, and a number too large to read gets a 400 error. |
+| [OpenLIT #2351](https://github.com/openlit/openlit/pull/2351) | Turning LangChain tracing off did not turn it off. The two `unwrap()` calls looked for an attribute literally named `BaseCallbackManager.__init__`, found nothing and returned. The callback handler stayed in place and the next `instrument()` added a second one, so every run was recorded twice. The calls now name the class and the method separately. |
+| [tool-eval-bench #429](https://github.com/SeraphimSerapis/tool-eval-bench/pull/429) | The MMLU graders skipped a reply that put the answer letter alone on the first line and explained below it. They took the last letter named in the explanation, so `C.` followed by "B is too small" was graded as B. A first line that holds only a label is now read as the answer, with the same guards as before. |
 
 </details>
 
