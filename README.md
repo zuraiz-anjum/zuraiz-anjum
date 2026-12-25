@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 15 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 18 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -107,7 +107,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **31** across **20** projects.
+Merged upstream: **34** across **23** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -147,6 +147,10 @@ Merged upstream: **31** across **20** projects.
 
 - [#44230](https://github.com/BerriAI/litellm/pull/44230) fix(streaming): restore the token estimate for streams that send no usage
 
+**brekkylab/backlot**
+
+- [#2114](https://github.com/brekkylab/backlot/pull/2114) gmail: a long run of digits and a unit in a larger:, smaller: or size: value is read as a shorter size is
+
 **Eigenwise/atomic-agents**
 
 - [#538](https://github.com/Eigenwise/atomic-agents/pull/538) fix(wikipedia): report failed queries instead of empty results
@@ -171,6 +175,10 @@ Merged upstream: **31** across **20** projects.
 
 - [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
 
+**Hebbian-Robotics/hflow**
+
+- [#860](https://github.com/Hebbian-Robotics/hflow/pull/860) fix(episode): read protobuf message fields in to_numpy and to_arrow
+
 **HKUDS/RAG-Anything**
 
 - [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
@@ -194,6 +202,10 @@ Merged upstream: **31** across **20** projects.
 **punkpeye/fastmcp**
 
 - [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
+
+**Simon-He95/markstream-vue**
+
+- [#888](https://github.com/Simon-He95/markstream-vue/pull/888) fix(parser): keep the no-newline marker out of split diff code
 
 **stacklok/toolhive**
 
