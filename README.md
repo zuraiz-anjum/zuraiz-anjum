@@ -71,7 +71,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>33 more merged fixes</summary>
+<summary>34 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -108,6 +108,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [Temps #2694](https://github.com/gotempsh/temps/pull/2694) | `expire()` in the KV SDK always returned `undefined`, because it read a field the server never sends, so a caller could not tell a missing key from a timeout that was set. It now returns `1` or `0` as its docs say. The old tests passed only because they mocked a reply the server does not give. |
 | [Kapso #258](https://github.com/Leeroo-AI/kapso/pull/258) | `kapso report` and `kapso compare` could name as delivered an attempt the build never delivered: one the harness could not verify, or one the judge never read. A campaign that delivered 0.5 was reported as 0.9 and named the winner of a comparison it should have lost. The engine, the report and `compare` now apply one rule. |
 | [MCPHub #2004](https://github.com/samanhappy/mcphub/pull/2004) | An OpenAPI 3.0 spec with a bound like `minimum: 0, exclusiveMinimum: true` gave a tool input schema that is not valid JSON Schema, and Ajv refused to compile the whole tool. The converter copied the boolean as it was. The bound now moves into the exclusive keyword, the way JSON Schema writes it. |
+| [HarnessRouter #997](https://github.com/HarnessRouter/harnessrouter/pull/997) | When a model provider's rate-limit error named the wait in minutes and seconds, like `7m12s`, the gateway lost it. Clients with automatic retries got no wait time to honour, and the message told the person to wait a minute. The full wait is now read (432 seconds here) and passed on. |
 
 </details>
 
