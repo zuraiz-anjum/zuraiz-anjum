@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 18 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 20 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,7 +109,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **34** across **23** projects.
+Merged upstream: **36** across **25** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -193,6 +193,10 @@ Merged upstream: **34** across **23** projects.
 
 - [#1832](https://github.com/mozilla-ai/any-llm/pull/1832) fix(openrouter): stop forwarding reasoning as a create() kwarg
 
+**openlit/openlit**
+
+- [#2351](https://github.com/openlit/openlit/pull/2351) fix(python-sdk): remove LangChain wrappers on uninstrument
+
 **pipecat-ai/pipecat**
 
 - [#7650](https://github.com/pipecat-ai/pipecat/pull/7650) Read "00:00" as "midnight", not "zero o'clock"
@@ -204,6 +208,10 @@ Merged upstream: **34** across **23** projects.
 **punkpeye/fastmcp**
 
 - [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
+
+**SeraphimSerapis/tool-eval-bench**
+
+- [#429](https://github.com/SeraphimSerapis/tool-eval-bench/pull/429) fix(mmlu): read a label alone on the first line above an explanation
 
 **Simon-He95/markstream-vue**
 
