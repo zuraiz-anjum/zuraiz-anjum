@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 23 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 24 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -115,7 +115,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **41** across **28** projects.
+Merged upstream: **42** across **29** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -184,6 +184,10 @@ Merged upstream: **41** across **28** projects.
 **generalaction/emdash**
 
 - [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
+
+**HarnessRouter/harnessrouter**
+
+- [#997](https://github.com/HarnessRouter/harnessrouter/pull/997) A wait the provider names in minutes and seconds (7m12s) is passed on
 
 **Hebbian-Robotics/hflow**
 
