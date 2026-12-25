@@ -12,17 +12,20 @@ Right now I lead a small team building RL environments and evals that AI models 
 
 **Free grader check:** send me one task and its grader, and I'll try to cheat it. You get what passed within 48 hours.
 
-<br>
+[Now](#what-im-doing-now) · [Grader challenge](#think-you-can-fool-a-grader) · [Open source](#open-source) · [Projects](#things-ive-built)
 
-**What I'm doing now**
+#### What I'm doing now
 
-Since July 2026 I've been building long-horizon environments for an AI training-data company. An environment gives an agent a real public dataset, a broken or unfinished pipeline, and a job that takes a hundred or so tool calls to finish properly. A verifier in its own container scores the result against data the agent never sees. Every task ships with a reference solution, alternate solutions that must also pass, and negative controls (a do-nothing agent, known shortcuts) that must score 0. I review the team's tasks against the client's bar before they ship.
+Since July 2026 I've been building long-horizon environments for an AI training-data company.
+
+- An environment gives an agent a real public dataset, a broken or unfinished pipeline, and a job that takes a hundred or so tool calls to finish properly.
+- A verifier in its own container scores the result against data the agent never sees.
+- Every task ships with a reference solution, alternate solutions that must also pass, and negative controls (a do-nothing agent, known shortcuts) that must score 0.
+- I review the team's tasks against the client's bar before they ship.
 
 The hard part is the grader. I try to break my own verifiers before a model does: planted reward files, processes left running after the episode, outputs that only look right on the visible split, answers a model can recall instead of work out. Then I read the agent runs to see why attempts passed or failed, and change the task until a pass means what it should. The client's work stays private. The method is public in grader-redteam below.
 
-<br>
-
-**Think you can fool a grader?**
+#### Think you can fool a grader?
 
 I keep a hardened grader for a deliberately tiny task. Get it to award a 1 without solving the task and I'll list your exploit and fix the grader. [Rules](https://github.com/zuraiz-anjum/grader-redteam/blob/main/challenge/CHALLENGE.md) · [submit an exploit](https://github.com/zuraiz-anjum/grader-redteam/issues/new?template=exploit.yml)
 
@@ -35,28 +38,14 @@ I keep a hardened grader for a deliberately tiny task. Get it to award a 1 witho
 
 <sub>Recorded from <a href="assets/grader-redteam-run.txt">this run</a>. The text is the tool's own output.</sub>
 
-<br>
-
-**Things I've built**
-
-| | |
-|:-|:-|
-| [**ARES**](https://github.com/zuraiz-anjum/ares-research) | A 27-node LangGraph system with 14 research modes that turns a question into a cited report. A fact checker and a critic send weak drafts back. RAG over ChromaDB, failover across four LLM providers, 123 tests. |
-| [**grader-redteam**](https://github.com/zuraiz-anjum/grader-redteam) | Throws a battery of cheats at any grader and reports which ones get through. A naive grader misses 9 of 11 checks; a hardened one misses none. Write-up: [how models cheat graders](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/how-models-cheat-graders.md). |
-| [**weather-aware-truck-routing**](https://github.com/zuraiz-anjum/weather-aware-truck-routing) | React and Django app for a dispatcher: three routes, the weather each one meets at the hour the truck gets there, a risk level per stretch and a 48-hour corridor heatmap. 181 backend tests. [Live app](https://weather-aware-truck-routing-smxk.onrender.com). |
-| [**pearls-aqi**](https://github.com/zuraiz-anjum/pearls-aqi) | Three-day air quality forecast for Lahore that retrains and republishes itself on GitHub Actions. Next-day RMSE 13.1, 42% better than persistence on embargoed out-of-fold data. [Live page](https://zuraiz-anjum.github.io/pearls-aqi/). |
-| [**pk-wiki-integrity-lakehouse**](https://github.com/zuraiz-anjum/pk-wiki-integrity-lakehouse) | Spark and Delta pipeline tracking edits and reverts on the Urdu, Punjabi, Sindhi and Pashto Wikipedias. Idempotent MERGE writes, schema drift quarantine, audit tables. |
-
-<br>
-
-**Open source**
+#### Open source
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg">
   <img alt="Chart of my merged upstream pull requests, running total by week" src="assets/merged-light.svg">
 </picture>
 
-I'm also an active open source contributor. Most of my fixes are in eval harnesses and RL environments, where a grader scores something wrong without crashing. Merged so far:
+Most of my fixes are in eval harnesses and RL environments, where a grader scores something wrong without crashing. Merged so far:
 
 | fix | what was wrong |
 |:-|:-|
@@ -113,6 +102,8 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 </details>
 
 Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
+
+The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
 Merged upstream: **42** across **29** projects.
@@ -254,7 +245,17 @@ Merged upstream: **42** across **29** projects.
 </details>
 <!-- UPSTREAM:END -->
 
-**What I work with**
+#### Things I've built
+
+| | |
+|:-|:-|
+| [**ARES**](https://github.com/zuraiz-anjum/ares-research) | A 27-node LangGraph system with 14 research modes that turns a question into a cited report. A fact checker and a critic send weak drafts back. RAG over ChromaDB, failover across four LLM providers, 123 tests. |
+| [**grader-redteam**](https://github.com/zuraiz-anjum/grader-redteam) | Throws a battery of cheats at any grader and reports which ones get through. A naive grader misses 9 of 11 checks; a hardened one misses none. Write-up: [how models cheat graders](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/how-models-cheat-graders.md). |
+| [**weather-aware-truck-routing**](https://github.com/zuraiz-anjum/weather-aware-truck-routing) | React and Django app for a dispatcher: three routes, the weather each one meets at the hour the truck gets there, a risk level per stretch and a 48-hour corridor heatmap. 181 backend tests. [Live app](https://weather-aware-truck-routing-smxk.onrender.com). |
+| [**pearls-aqi**](https://github.com/zuraiz-anjum/pearls-aqi) | Three-day air quality forecast for Lahore that retrains and republishes itself on GitHub Actions. Next-day RMSE 13.1, 42% better than persistence on embargoed out-of-fold data. [Live page](https://zuraiz-anjum.github.io/pearls-aqi/). |
+| [**pk-wiki-integrity-lakehouse**](https://github.com/zuraiz-anjum/pk-wiki-integrity-lakehouse) | Spark and Delta pipeline tracking edits and reverts on the Urdu, Punjabi, Sindhi and Pashto Wikipedias. Idempotent MERGE writes, schema drift quarantine, audit tables. |
+
+#### What I work with
 
 Python, TypeScript, React, Node, Express, MongoDB, Django, FastAPI, PostgreSQL, LangGraph, ChromaDB, PyTorch, Spark, Docker, GitHub Actions.
 
