@@ -71,7 +71,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>29 more merged fixes</summary>
+<summary>32 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -104,6 +104,9 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [OpenLIT #2351](https://github.com/openlit/openlit/pull/2351) | Turning LangChain tracing off did not turn it off. The two `unwrap()` calls looked for an attribute literally named `BaseCallbackManager.__init__`, found nothing and returned. The callback handler stayed in place and the next `instrument()` added a second one, so every run was recorded twice. The calls now name the class and the method separately. |
 | [tool-eval-bench #429](https://github.com/SeraphimSerapis/tool-eval-bench/pull/429) | The MMLU graders skipped a reply that put the answer letter alone on the first line and explained below it. They took the last letter named in the explanation, so `C.` followed by "B is too small" was graded as B. A first line that holds only a label is now read as the answer, with the same guards as before. |
 | [traccia-py #133](https://github.com/traccia-ai/traccia-py/pull/133) | With a span rate limit set, a span that was going to be dropped anyway first held the app's thread for the full 100 ms wait, waking about once a millisecond. The limiter now works out from the token deficit when the next token is due. Past the wait limit the span is dropped at once, otherwise the thread sleeps once for that time. |
+| [Artil Connect #96](https://github.com/artilai/connect/pull/96) | A Slack channel named in a script without capitals, like `#雑談`, could send a message in but could not be answered, written to or allowed by name: the server refused it as "not a Slack email or #channel". The name pattern only took lowercase letters, which Japanese, Arabic or Hindi do not have. It now takes those letters too and still refuses what it refused before. |
+| [Temps #2694](https://github.com/gotempsh/temps/pull/2694) | `expire()` in the KV SDK always returned `undefined`, because it read a field the server never sends, so a caller could not tell a missing key from a timeout that was set. It now returns `1` or `0` as its docs say. The old tests passed only because they mocked a reply the server does not give. |
+| [Kapso #258](https://github.com/Leeroo-AI/kapso/pull/258) | `kapso report` and `kapso compare` could name as delivered an attempt the build never delivered: one the harness could not verify, or one the judge never read. A campaign that delivered 0.5 was reported as 0.9 and named the winner of a comparison it should have lost. The engine, the report and `compare` now apply one rule. |
 
 </details>
 
