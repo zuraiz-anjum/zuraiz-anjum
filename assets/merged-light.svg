@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="260" viewBox="0 0 720 260" role="img" aria-labelledby="t">
-<title id="t">Merged upstream pull requests: 42 by the week of 21 Dec 2026</title>
+<title id="t">Merged upstream pull requests: 43 by the week of 21 Dec 2026</title>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
 <text x="44" y="22" font-size="15" font-weight="600" fill="#1f2328">Merged upstream pull requests</text>
 <text x="44" y="40" font-size="12" fill="#59636e">Running total by week, from the GitHub search API</text>
@@ -20,8 +20,8 @@
 <text x="319.6" y="238" font-size="11" text-anchor="middle" fill="#59636e">16 Nov</text>
 <text x="457.3" y="238" font-size="11" text-anchor="middle" fill="#59636e">30 Nov</text>
 <text x="664" y="238" font-size="11" text-anchor="middle" fill="#59636e">21 Dec</text>
-<polygon points="44,220 44,216.7 112.9,216.7 181.8,216.7 250.7,203.6 319.6,200.3 388.4,193.8 457.3,193.8 526.2,190.5 595.1,187.2 664,82.2 664,220" fill="#0969da" fill-opacity="0.12"/>
-<polyline points="44,216.7 112.9,216.7 181.8,216.7 250.7,203.6 319.6,200.3 388.4,193.8 457.3,193.8 526.2,190.5 595.1,187.2 664,82.2" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="664" cy="82.2" r="4" fill="#0969da"/>
-<text x="674" y="87.2" font-size="14" font-weight="600" fill="#1f2328">42</text>
+<polygon points="44,220 44,216.7 112.9,216.7 181.8,216.7 250.7,203.6 319.6,200.3 388.4,193.8 457.3,193.8 526.2,190.5 595.1,187.2 664,79 664,220" fill="#0969da" fill-opacity="0.12"/>
+<polyline points="44,216.7 112.9,216.7 181.8,216.7 250.7,203.6 319.6,200.3 388.4,193.8 457.3,193.8 526.2,190.5 595.1,187.2 664,79" fill="none" stroke="#0969da" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="664" cy="79" r="4" fill="#0969da"/>
+<text x="674" y="84" font-size="14" font-weight="600" fill="#1f2328">43</text>
 </svg>

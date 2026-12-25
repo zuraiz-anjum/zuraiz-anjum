@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 24 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 25 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -107,7 +107,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **42** across **29** projects.
+Merged upstream: **43** across **30** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -176,6 +176,10 @@ Merged upstream: **42** across **29** projects.
 **generalaction/emdash**
 
 - [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
+
+**haris-musa/excel-mcp-server**
+
+- [#391](https://github.com/haris-musa/excel-mcp-server/pull/391) fix(calc): leave CELL("width") uncalculated for every column of a shared width
 
 **HarnessRouter/harnessrouter**
 
