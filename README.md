@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 25 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 27 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,7 +109,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **43** across **30** projects.
+Merged upstream: **45** across **32** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -195,6 +195,10 @@ Merged upstream: **43** across **30** projects.
 
 - [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
 
+**huozhi/sugar-high**
+
+- [#372](https://github.com/huozhi/sugar-high/pull/372) fix: keep the text of an open tag that is missing its `>`
+
 **Leeroo-AI/kapso**
 
 - [#258](https://github.com/Leeroo-AI/kapso/pull/258) fix(report): an unverified or unjudged attempt is never the deliverable
@@ -246,6 +250,10 @@ Merged upstream: **43** across **30** projects.
 **traccia-ai/traccia-py**
 
 - [#133](https://github.com/traccia-ai/traccia-py/pull/133) fix(rate-limiter): stop blocking on spans that will be dropped anyway
+
+**uoftcprg/pokerkit**
+
+- [#59](https://github.com/uoftcprg/pokerkit/pull/59) Keep the commentary of board dealing actions
 
 <sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>
 
