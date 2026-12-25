@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 14 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 15 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -104,7 +104,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 Eight of these written up case by case, with the inputs and numbers: [Eight grader bugs I fixed in open-source evals](https://github.com/zuraiz-anjum/grader-redteam/blob/main/docs/grader-bugs.md).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **29** across **19** projects.
+Merged upstream: **31** across **20** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -124,6 +124,12 @@ Merged upstream: **29** across **19** projects.
 - [#1570](https://github.com/openenv/OpenEnv/pull/1570) fix(tbench2_env): treat a nan or inf reward.txt as no verdict
 - [#1569](https://github.com/openenv/OpenEnv/pull/1569) fix(finqa_env): strip the year label before the percentage points fallback
 
+**rhesis-ai/rhesis**
+
+- [#3633](https://github.com/rhesis-ai/rhesis/pull/3633) fix(sdk): keep only twin criteria on exact text
+- [#3614](https://github.com/rhesis-ai/rhesis/pull/3614) fix(sdk): match verdicts that echo the prompt label or add a period
+- [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
+
 **artilai/connect**
 
 - [#88](https://github.com/artilai/connect/pull/88) fix(server): list messages by an address with capitals
@@ -134,14 +140,13 @@ Merged upstream: **29** across **19** projects.
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
 - [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
 
-**rhesis-ai/rhesis**
-
-- [#3614](https://github.com/rhesis-ai/rhesis/pull/3614) fix(sdk): match verdicts that echo the prompt label or add a period
-- [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
-
 **BerriAI/litellm**
 
 - [#44230](https://github.com/BerriAI/litellm/pull/44230) fix(streaming): restore the token estimate for streams that send no usage
+
+**Eigenwise/atomic-agents**
+
+- [#538](https://github.com/Eigenwise/atomic-agents/pull/538) fix(wikipedia): report failed queries instead of empty results
 
 **EuroEval/EuroEval**
 
