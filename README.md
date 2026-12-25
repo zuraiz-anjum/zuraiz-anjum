@@ -71,7 +71,7 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>21 more merged fixes</summary>
+<summary>23 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -96,6 +96,8 @@ I'm also an active open source contributor. Most of my fixes are in eval harness
 | [rhesis #3614](https://github.com/rhesis-ai/rhesis/pull/3614) | Judge verdicts were matched to criteria on exact text, so a verdict that copied the prompt's `P1.` label or added a final period was not matched to its criterion. A repeated labelled verdict could then be handed to the next criterion, so a prohibition the judge never checked counted as respected. |
 | [FastMCP #740](https://github.com/punkpeye/fastmcp/pull/740) | Setting the ping log level to `critical`, `alert` or `emergency` logged a failed ping at info level, quieter than `error` does. Those levels now log it as an error. |
 | [Temps #2688](https://github.com/gotempsh/temps/pull/2688) | The generated CLI reference was built from a hand-kept list of command groups, so it covered 32 of the 107 commands that `temps --help` lists. It is now generated from the same program the CLI runs. |
+| [Atomic Agents #538](https://github.com/Eigenwise/atomic-agents/pull/538) | A Wikipedia query that failed came back as an empty result list, the same as a search with no matches. A common slip like `language="jp"` for `ja` returned nothing, and so did a search error sent back as HTTP 200. Each failed query is now reported with its error. |
+| [rhesis #3633](https://github.com/rhesis-ai/rhesis/pull/3633) | Two criteria that differed only by a label or final punctuation, like `Offer a refund` and `Offer a refund?`, turned off label and punctuation matching for the whole contract. A repeated verdict could then stand in again for a prohibition the judge never checked. Now only those two are compared on exact text. |
 
 </details>
 
