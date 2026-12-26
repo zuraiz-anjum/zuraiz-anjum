@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 27 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 31 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,7 +109,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **45** across **32** projects.
+Merged upstream: **50** across **36** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -135,6 +135,12 @@ Merged upstream: **45** across **32** projects.
 - [#88](https://github.com/artilai/connect/pull/88) fix(server): list messages by an address with capitals
 - [#86](https://github.com/artilai/connect/pull/86) fix(server): find an account by a name with capitals beyond ASCII
 
+**gotempsh/temps**
+
+- [#2695](https://github.com/gotempsh/temps/pull/2695) fix(blob-sdk): keep a numeric first folder of a pathname
+- [#2694](https://github.com/gotempsh/temps/pull/2694) fix(kv-sdk): return 1 or 0 from expire(), not undefined
+- [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
+
 **rhesis-ai/rhesis**
 
 - [#3633](https://github.com/rhesis-ai/rhesis/pull/3633) fix(sdk): keep only twin criteria on exact text
@@ -145,11 +151,6 @@ Merged upstream: **45** across **32** projects.
 
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
 - [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
-
-**gotempsh/temps**
-
-- [#2694](https://github.com/gotempsh/temps/pull/2694) fix(kv-sdk): return 1 or 0 from expire(), not undefined
-- [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
 
 **BerriAI/litellm**
 
@@ -199,9 +200,21 @@ Merged upstream: **45** across **32** projects.
 
 - [#372](https://github.com/huozhi/sugar-high/pull/372) fix: keep the text of an open tag that is missing its `>`
 
+**i-am-bee/beeai-framework**
+
+- [#2229](https://github.com/i-am-bee/beeai-framework/pull/2229) fix(memory): evict consecutive tool calls with their results in Python TokenMemory
+
 **Leeroo-AI/kapso**
 
 - [#258](https://github.com/Leeroo-AI/kapso/pull/258) fix(report): an unverified or unjudged attempt is never the deliverable
+
+**letterstory/letter**
+
+- [#73](https://github.com/letterstory/letter/pull/73) fix(crawl): code blocks keep their indentation
+
+**microsoft/FLAML**
+
+- [#1745](https://github.com/microsoft/FLAML/pull/1745) fix: keep the inclusive qlograndint upper bound in OptunaSearch.convert_search_space
 
 **mobile-next/mobile-mcp**
 
@@ -210,6 +223,10 @@ Merged upstream: **45** across **32** projects.
 **mozilla-ai/any-llm**
 
 - [#1832](https://github.com/mozilla-ai/any-llm/pull/1832) fix(openrouter): stop forwarding reasoning as a create() kwarg
+
+**niklasf/python-chess**
+
+- [#1257](https://github.com/niklasf/python-chess/pull/1257) Split alpha from custom SVG arrow colors
 
 **openlit/openlit**
 
