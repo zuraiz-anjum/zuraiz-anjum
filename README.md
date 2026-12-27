@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 31 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 37 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,7 +109,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **50** across **36** projects.
+Merged upstream: **58** across **42** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -152,6 +152,20 @@ Merged upstream: **50** across **36** projects.
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
 - [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
 
+**HKUDS/RAG-Anything**
+
+- [#591](https://github.com/HKUDS/RAG-Anything/pull/591) fix(modalprocessors): parse replies with line breaks inside JSON strings
+- [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
+
+**RobertTLange/gymnax**
+
+- [#146](https://github.com/RobertTLange/gymnax/pull/146) fix(minatar): stop Asterix spawns from overwriting a live entity
+- [#145](https://github.com/RobertTLange/gymnax/pull/145) fix: stop MountainCarContinuous at the left wall like Gymnasium
+
+**0sec-labs/0security**
+
+- [#1645](https://github.com/0sec-labs/0security/pull/1645) fix(bench): keep a saved result when the spend cap skips a scan
+
 **BerriAI/litellm**
 
 - [#44230](https://github.com/BerriAI/litellm/pull/44230) fix(streaming): restore the token estimate for streams that send no usage
@@ -168,6 +182,10 @@ Merged upstream: **50** across **36** projects.
 
 - [#2516](https://github.com/EuroEval/EuroEval/pull/2516) fix: keep LiteLLM scores aligned when a response has malformed logprobs
 
+**EvolvingLMMs-Lab/lmms-eval**
+
+- [#1977](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1977) fix(csbench): ask for one of A, B, C or D in the four-option MCQ prompt
+
 **Farama-Foundation/Gymnasium**
 
 - [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
@@ -180,6 +198,10 @@ Merged upstream: **50** across **36** projects.
 
 - [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
 
+**gpustack/gpustack**
+
+- [#7609](https://github.com/gpustack/gpustack/pull/7609) fix(hub): match the Hugging Face mmproj file only next to main weights
+
 **haris-musa/excel-mcp-server**
 
 - [#391](https://github.com/haris-musa/excel-mcp-server/pull/391) fix(calc): leave CELL("width") uncalculated for every column of a shared width
@@ -191,10 +213,6 @@ Merged upstream: **50** across **36** projects.
 **Hebbian-Robotics/hflow**
 
 - [#860](https://github.com/Hebbian-Robotics/hflow/pull/860) fix(episode): read protobuf message fields in to_numpy and to_arrow
-
-**HKUDS/RAG-Anything**
-
-- [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
 
 **huozhi/sugar-high**
 
@@ -232,6 +250,10 @@ Merged upstream: **50** across **36** projects.
 
 - [#2351](https://github.com/openlit/openlit/pull/2351) fix(python-sdk): remove LangChain wrappers on uninstrument
 
+**pikepdf/pikepdf**
+
+- [#804](https://github.com/pikepdf/pikepdf/pull/804) fix: map the Symbol glyphs phi, phi1, product and summation correctly
+
 **pipecat-ai/pipecat**
 
 - [#7650](https://github.com/pipecat-ai/pipecat/pull/7650) Read "00:00" as "midnight", not "zero o'clock"
@@ -243,6 +265,10 @@ Merged upstream: **50** across **36** projects.
 **punkpeye/fastmcp**
 
 - [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
+
+**py-pdf/fpdf2**
+
+- [#2332](https://github.com/py-pdf/fpdf2/pull/2332) write_html: read CSS property names without regard to case
 
 **samanhappy/mcphub**
 
