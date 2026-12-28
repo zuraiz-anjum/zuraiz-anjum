@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 37 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 40 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,13 +109,18 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **58** across **42** projects.
+Merged upstream: **66** across **45** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
 
 **xlang-ai/OSWorld**
 
+- [#1013](https://github.com/xlang-ai/OSWorld/pull/1013) fix(gimp): compare color and alpha in compare_image_list
+- [#1012](https://github.com/xlang-ai/OSWorld/pull/1012) fix(chrome): accept only Manchester, GB in 368d9ba4
+- [#1011](https://github.com/xlang-ai/OSWorld/pull/1011) fix(slides): apply the split run fix to compare_pptx_files_robust
+- [#1005](https://github.com/xlang-ai/OSWorld/pull/1005) fix(calc): read cells and sparklines from the named sheet (#565 subset)
+- [#1004](https://github.com/xlang-ai/OSWorld/pull/1004) fix(multi_apps): fail 2b9493d7 while LibreOffice is still running
 - [#994](https://github.com/xlang-ai/OSWorld/pull/994) fix(vscode): score JSONC settings in compare_config
 - [#877](https://github.com/xlang-ai/OSWorld/pull/877) fix(slides): measure the unbulleted continuation line at marL + indent in a669ef01
 - [#876](https://github.com/xlang-ai/OSWorld/pull/876) fix(gimp): ignore alpha when measuring a contrast increase
@@ -165,6 +170,10 @@ Merged upstream: **58** across **42** projects.
 **0sec-labs/0security**
 
 - [#1645](https://github.com/0sec-labs/0security/pull/1645) fix(bench): keep a saved result when the spend cap skips a scan
+
+**ag2ai/ag2**
+
+- [#3914](https://github.com/ag2ai/ag2/pull/3914) fix(tealtiger): reserve the call cost before the rate-limit wait
 
 **BerriAI/litellm**
 
@@ -242,6 +251,10 @@ Merged upstream: **58** across **42** projects.
 
 - [#1832](https://github.com/mozilla-ai/any-llm/pull/1832) fix(openrouter): stop forwarding reasoning as a create() kwarg
 
+**nestjs/nest**
+
+- [#19054](https://github.com/nestjs/nest/pull/19054) fix(node): register a route on each path of a list passed to get()
+
 **niklasf/python-chess**
 
 - [#1257](https://github.com/niklasf/python-chess/pull/1257) Split alpha from custom SVG arrow colors
@@ -269,6 +282,10 @@ Merged upstream: **58** across **42** projects.
 **py-pdf/fpdf2**
 
 - [#2332](https://github.com/py-pdf/fpdf2/pull/2332) write_html: read CSS property names without regard to case
+
+**pydantic/genai-prices**
+
+- [#1104](https://github.com/pydantic/genai-prices/pull/1104) Price deepseek-chat and deepseek-reasoner after DeepSeek ended off-peak pricing
 
 **samanhappy/mcphub**
 
