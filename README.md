@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 40 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 45 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,7 +109,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **66** across **45** projects.
+Merged upstream: **74** across **50** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -146,6 +146,12 @@ Merged upstream: **66** across **45** projects.
 - [#2694](https://github.com/gotempsh/temps/pull/2694) fix(kv-sdk): return 1 or 0 from expire(), not undefined
 - [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
 
+**OpenAdaptAI/openadapt-evals**
+
+- [#371](https://github.com/OpenAdaptAI/openadapt-evals/pull/371) fix: score WAA tasks that declare no expected in evaluate_server.py
+- [#370](https://github.com/OpenAdaptAI/openadapt-evals/pull/370) fix: run postconfig execute and launch steps in evaluate_server.py
+- [#369](https://github.com/OpenAdaptAI/openadapt-evals/pull/369) fix: pass evaluator options to WAA metrics in evaluate_server.py
+
 **rhesis-ai/rhesis**
 
 - [#3633](https://github.com/rhesis-ai/rhesis/pull/3633) fix(sdk): keep only twin criteria on exact text
@@ -156,6 +162,11 @@ Merged upstream: **66** across **45** projects.
 
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
 - [#9503](https://github.com/comet-ml/opik/pull/9503) [issue-9502] [SDK] fix: keep an item's own id in evaluate_on_dict_items
+
+**Farama-Foundation/Gymnasium**
+
+- [#1959](https://github.com/Farama-Foundation/Gymnasium/pull/1959) Fix `FuncEnv.transform` not transforming `transition_info`
+- [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
 
 **HKUDS/RAG-Anything**
 
@@ -194,10 +205,6 @@ Merged upstream: **66** across **45** projects.
 **EvolvingLMMs-Lab/lmms-eval**
 
 - [#1977](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1977) fix(csbench): ask for one of A, B, C or D in the four-option MCQ prompt
-
-**Farama-Foundation/Gymnasium**
-
-- [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
 
 **Farama-Foundation/MO-Gymnasium**
 
@@ -259,9 +266,17 @@ Merged upstream: **66** across **45** projects.
 
 - [#1257](https://github.com/niklasf/python-chess/pull/1257) Split alpha from custom SVG arrow colors
 
+**omnara-ai/omnara**
+
+- [#1088](https://github.com/omnara-ai/omnara/pull/1088) fix(web): carry rounded seconds into minutes in trace durations
+
 **openlit/openlit**
 
 - [#2351](https://github.com/openlit/openlit/pull/2351) fix(python-sdk): remove LangChain wrappers on uninstrument
+
+**oumi-ai/oumi**
+
+- [#2849](https://github.com/oumi-ai/oumi/pull/2849) fix(inference): send a list system message to Anthropic as text blocks
 
 **pikepdf/pikepdf**
 
@@ -287,6 +302,10 @@ Merged upstream: **66** across **45** projects.
 
 - [#1104](https://github.com/pydantic/genai-prices/pull/1104) Price deepseek-chat and deepseek-reasoner after DeepSeek ended off-peak pricing
 
+**remsky/Kokoro-FastAPI**
+
+- [#638](https://github.com/remsky/Kokoro-FastAPI/pull/638) fix(web): keep a root path that starts with /web
+
 **samanhappy/mcphub**
 
 - [#2004](https://github.com/samanhappy/mcphub/pull/2004) fix(openapi): convert boolean exclusive bounds in imported schemas
@@ -310,6 +329,10 @@ Merged upstream: **66** across **45** projects.
 **traccia-ai/traccia-py**
 
 - [#133](https://github.com/traccia-ai/traccia-py/pull/133) fix(rate-limiter): stop blocking on spans that will be dropped anyway
+
+**ucbepic/docetl**
+
+- [#566](https://github.com/ucbepic/docetl/pull/566) fix(validation): do not lowercase object field names and enum values
 
 **uoftcprg/pokerkit**
 
