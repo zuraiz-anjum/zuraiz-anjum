@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 45 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 48 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,7 +109,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **74** across **50** projects.
+Merged upstream: **77** across **53** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -189,6 +189,14 @@ Merged upstream: **74** across **50** projects.
 **BerriAI/litellm**
 
 - [#44230](https://github.com/BerriAI/litellm/pull/44230) fix(streaming): restore the token estimate for streams that send no usage
+
+**BetterDB-inc/monitor**
+
+- [#883](https://github.com/BetterDB-inc/monitor/pull/883) Use approved per-category thresholds in cache threshold recommendations
+
+**blazickjp/arxiv-mcp-server**
+
+- [#318](https://github.com/blazickjp/arxiv-mcp-server/pull/318) fix: accept arXiv abs/pdf URLs that carry a query string or fragment
 
 **brekkylab/backlot**
 
@@ -285,6 +293,10 @@ Merged upstream: **74** across **50** projects.
 **pipecat-ai/pipecat**
 
 - [#7650](https://github.com/pipecat-ai/pipecat/pull/7650) Read "00:00" as "midnight", not "zero o'clock"
+
+**PostHog/posthog-python**
+
+- [#1446](https://github.com/PostHog/posthog-python/pull/1446) fix(ai): keep caller token counts on streamed generations
 
 **preferencemodel/karotte**
 
