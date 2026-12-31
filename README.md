@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 48 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 50 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -109,7 +109,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **77** across **53** projects.
+Merged upstream: **82** across **55** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -139,6 +139,12 @@ Merged upstream: **77** across **53** projects.
 - [#96](https://github.com/artilai/connect/pull/96) fix(slack-channel): answer a channel named in a script without capitals
 - [#88](https://github.com/artilai/connect/pull/88) fix(server): list messages by an address with capitals
 - [#86](https://github.com/artilai/connect/pull/86) fix(server): find an account by a name with capitals beyond ASCII
+
+**Eigenwise/atomic-agents**
+
+- [#557](https://github.com/Eigenwise/atomic-agents/pull/557) fix(serply): report failed queries instead of empty results
+- [#555](https://github.com/Eigenwise/atomic-agents/pull/555) fix(arxiv): report failed queries instead of empty results
+- [#538](https://github.com/Eigenwise/atomic-agents/pull/538) fix(wikipedia): report failed queries instead of empty results
 
 **gotempsh/temps**
 
@@ -173,6 +179,11 @@ Merged upstream: **77** across **53** projects.
 - [#591](https://github.com/HKUDS/RAG-Anything/pull/591) fix(modalprocessors): parse replies with line breaks inside JSON strings
 - [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
 
+**open-thought/reasoning-gym**
+
+- [#620](https://github.com/open-thought/reasoning-gym/pull/620) Fix knight_swap impossible puzzles that are solvable on the shown board
+- [#619](https://github.com/open-thought/reasoning-gym/pull/619) Keep the time and UTC offset in time_intervals weekday datetimes
+
 **RobertTLange/gymnax**
 
 - [#146](https://github.com/RobertTLange/gymnax/pull/146) fix(minatar): stop Asterix spawns from overwriting a live entity
@@ -185,6 +196,10 @@ Merged upstream: **77** across **53** projects.
 **ag2ai/ag2**
 
 - [#3914](https://github.com/ag2ai/ag2/pull/3914) fix(tealtiger): reserve the call cost before the rate-limit wait
+
+**apache/burr**
+
+- [#1113](https://github.com/apache/burr/pull/1113) fix(core): use format kwarg in visualize when the path has no suffix
 
 **BerriAI/litellm**
 
@@ -201,10 +216,6 @@ Merged upstream: **77** across **53** projects.
 **brekkylab/backlot**
 
 - [#2114](https://github.com/brekkylab/backlot/pull/2114) gmail: a long run of digits and a unit in a larger:, smaller: or size: value is read as a shorter size is
-
-**Eigenwise/atomic-agents**
-
-- [#538](https://github.com/Eigenwise/atomic-agents/pull/538) fix(wikipedia): report failed queries instead of empty results
 
 **EuroEval/EuroEval**
 
