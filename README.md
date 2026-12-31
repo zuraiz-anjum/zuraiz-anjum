@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>37 more merged fixes</summary>
+<summary>74 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -101,6 +101,43 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [excel-mcp-server #391](https://github.com/haris-musa/excel-mcp-server/pull/391) | When several columns were resized together, `CELL("width")` returned the default width of 8 for every column but the first. Those columns are now left uncalculated, like any other resized column, instead of giving a wrong number. |
 | [pokerkit #59](https://github.com/uoftcprg/pokerkit/pull/59) | A hand history comment on a board dealing action, such as `d db Jc3d5c # flop`, was dropped when the file was loaded. Comments on every other action were kept. |
 | [sugar-high #372](https://github.com/huozhi/sugar-high/pull/372) | An open JSX or HTML tag that reached `</` before its `>` got an extra `<` in the highlighted output, and the code after it was coloured as JSX text. |
+| [reasoning-gym #619](https://github.com/open-thought/reasoning-gym/pull/619) | One date format lost its time of day and UTC offset before the answer was worked out, so the reference answer was always a whole number of days. |
+| [reasoning-gym #620](https://github.com/open-thought/reasoning-gym/pull/620) | Some knight swap puzzles marked impossible could be solved on the board as drawn, because the deleted move was never shown. |
+| [lmms-eval #1977](https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1977) | A four-option question set told the model to answer "A or B". A model that obeyed could score at most 53%. |
+| [Burr #1113](https://github.com/apache/burr/pull/1113) | `visualize("app", format="svg")` wrote a PNG. A path with no suffix now uses the format that was asked for. |
+| [genai-prices #1104](https://github.com/pydantic/genai-prices/pull/1104) | Two DeepSeek models were still priced at the July 2025 rates, with an off-peak discount that had ended. |
+| [AG2 #3914](https://github.com/ag2ai/ag2/pull/3914) | With a rate limit set, several tool calls from one reply could run past the cost limit. The cost is now reserved before the wait. |
+| [OSWorld #1004](https://github.com/xlang-ai/OSWorld/pull/1004) | A task to force quit LibreOffice always passed, because a typo in the check meant it never saw the running program. |
+| [OSWorld #1005](https://github.com/xlang-ai/OSWorld/pull/1005) | Spreadsheet checks could read the wrong sheet, because they guessed the file name from the sheet id. |
+| [OSWorld #1011](https://github.com/xlang-ai/OSWorld/pull/1011) | A correct slide could fail when LibreOffice stored one line of text in several pieces with the same formatting. |
+| [OSWorld #1012](https://github.com/xlang-ai/OSWorld/pull/1012) | A weather task for Manchester, GB also accepted pages for US towns called Manchester. |
+| [OSWorld #1013](https://github.com/xlang-ai/OSWorld/pull/1013) | An image check looked only at transparency, so any opaque picture counted as equal to the expected one. |
+| [openadapt-evals #369](https://github.com/OpenAdaptAI/openadapt-evals/pull/369) | The scoring server never passed a task's options to its metric. |
+| [openadapt-evals #370](https://github.com/OpenAdaptAI/openadapt-evals/pull/370) | The scoring server skipped the save and launch steps that some tasks need right before scoring. |
+| [openadapt-evals #371](https://github.com/OpenAdaptAI/openadapt-evals/pull/371) | Tasks with no expected value called their metric with an extra argument. They are now scored like in the original benchmark. |
+| [0security #1645](https://github.com/0sec-labs/0security/pull/1645) | In the benchmark script, a scan skipped by the spend cap overwrote the result already saved for it. |
+| [BetterDB #883](https://github.com/BetterDB-inc/monitor/pull/883) | Cache threshold recommendations ignored a per-category threshold that had already been approved. |
+| [Oumi #2849](https://github.com/oumi-ai/oumi/pull/2849) | A system message written as a list failed on the Anthropic engine before it reached the server. |
+| [Gymnasium #1959](https://github.com/Farama-Foundation/Gymnasium/pull/1959) | `FuncEnv.transform` saved the transformed `transition_info` under a name nothing read, so it was never vectorised. |
+| [Omnara #1088](https://github.com/omnara-ai/omnara/pull/1088) | A trace duration could show as `1m 60s`. It now shows `2m 0s`. |
+| [Letter #73](https://github.com/letterstory/letter/pull/73) | Crawled code blocks lost their indentation, which breaks Python examples. |
+| [RAG-Anything #591](https://github.com/HKUDS/RAG-Anything/pull/591) | A model reply with a real line break inside a JSON string could not be parsed. |
+| [PostHog Python #1446](https://github.com/PostHog/posthog-python/pull/1446) | On streamed calls, token counts set by the caller were replaced by the ones from the stream. |
+| [DocETL #566](https://github.com/ucbepic/docetl/pull/566) | Field names and enum values in a schema were lowercased, so `firstName` came back as `firstname`. |
+| [fpdf2 #2332](https://github.com/py-pdf/fpdf2/pull/2332) | `write_html()` ignored a CSS property such as `COLOR` when it was not in lower case. |
+| [gymnax #145](https://github.com/RobertTLange/gymnax/pull/145) | The car in MountainCarContinuous kept its speed into the left wall. It now stops there, like in Gymnasium. |
+| [gymnax #146](https://github.com/RobertTLange/gymnax/pull/146) | A new spawn in Asterix could overwrite an enemy or treasure that was still on the board. |
+| [arxiv-mcp-server #318](https://github.com/blazickjp/arxiv-mcp-server/pull/318) | arXiv links with a query string or a `#page` part were rejected. |
+| [Atomic Agents #555](https://github.com/Eigenwise/atomic-agents/pull/555) | A failed arXiv query, for example from a rate limit, looked the same as a search with no results. |
+| [Atomic Agents #557](https://github.com/Eigenwise/atomic-agents/pull/557) | A failed Serply search, for example from a wrong API key, looked the same as a search with no results. |
+| [Temps #2695](https://github.com/gotempsh/temps/pull/2695) | The blob SDK dropped the first folder of a path when it was a number, so `2024/q1.csv` became `q1.csv`. |
+| [BeeAI Framework #2229](https://github.com/i-am-bee/beeai-framework/pull/2229) | When memory was trimmed, a tool result could stay behind without the call it belonged to. |
+| [GPUStack #7609](https://github.com/gpustack/gpustack/pull/7609) | When a file pattern matched no model weights, the image projector file was downloaded and used as the model. |
+| [FLAML #1745](https://github.com/microsoft/FLAML/pull/1745) | `qlograndint` promises an inclusive upper bound, but the Optuna search never tried that value. |
+| [NestJS #19054](https://github.com/nestjs/nest/pull/19054) | With the Node adapter, `router.get(["/health", "/healthz"], ...)` registered the paths as handlers, so both answered 404. |
+| [python-chess #1257](https://github.com/niklasf/python-chess/pull/1257) | Custom arrow colours with transparency were written in a form that some SVG viewers cannot read. |
+| [pikepdf #804](https://github.com/pikepdf/pikepdf/pull/804) | Four glyphs of the Symbol font, such as the product and sum signs, were written with the wrong code. |
+| [Kokoro-FastAPI #638](https://github.com/remsky/Kokoro-FastAPI/pull/638) | The web player could not find its API behind a proxy path that starts with `/web`, such as `/webui`. |
 
 </details>
 
