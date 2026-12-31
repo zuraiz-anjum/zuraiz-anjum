@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>74 more merged fixes</summary>
+<summary>75 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -138,6 +138,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [python-chess #1257](https://github.com/niklasf/python-chess/pull/1257) | Custom arrow colours with transparency were written in a form that some SVG viewers cannot read. |
 | [pikepdf #804](https://github.com/pikepdf/pikepdf/pull/804) | Four glyphs of the Symbol font, such as the product and sum signs, were written with the wrong code. |
 | [Kokoro-FastAPI #638](https://github.com/remsky/Kokoro-FastAPI/pull/638) | The web player could not find its API behind a proxy path that starts with `/web`, such as `/webui`. |
+| [pokerkit #68](https://github.com/uoftcprg/pokerkit/pull/68) | PokerStars hands where a returning player posts missed blinds were read wrong, so the pot and the stacks came out wrong. |
 
 </details>
 
