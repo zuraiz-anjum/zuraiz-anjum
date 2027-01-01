@@ -151,7 +151,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **86** across **56** projects.
+Merged upstream: **87** across **56** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -168,6 +168,13 @@ Merged upstream: **86** across **56** projects.
 - [#876](https://github.com/xlang-ai/OSWorld/pull/876) fix(gimp): ignore alpha when measuring a contrast increase
 - [#687](https://github.com/xlang-ai/OSWorld/pull/687) fix(calc): read single absolute cells in conditional formatting formulas
 - [#686](https://github.com/xlang-ai/OSWorld/pull/686) fix(gimp): only crop to visible content in check_image_size when ignore_transparent is set
+
+**gotempsh/temps**
+
+- [#2812](https://github.com/gotempsh/temps/pull/2812) fix(analytics-sdk): count engaged time once, also after a window switch
+- [#2695](https://github.com/gotempsh/temps/pull/2695) fix(blob-sdk): keep a numeric first folder of a pathname
+- [#2694](https://github.com/gotempsh/temps/pull/2694) fix(kv-sdk): return 1 or 0 from expire(), not undefined
+- [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
 
 **openenv/OpenEnv**
 
@@ -187,12 +194,6 @@ Merged upstream: **86** across **56** projects.
 - [#557](https://github.com/Eigenwise/atomic-agents/pull/557) fix(serply): report failed queries instead of empty results
 - [#555](https://github.com/Eigenwise/atomic-agents/pull/555) fix(arxiv): report failed queries instead of empty results
 - [#538](https://github.com/Eigenwise/atomic-agents/pull/538) fix(wikipedia): report failed queries instead of empty results
-
-**gotempsh/temps**
-
-- [#2695](https://github.com/gotempsh/temps/pull/2695) fix(blob-sdk): keep a numeric first folder of a pathname
-- [#2694](https://github.com/gotempsh/temps/pull/2694) fix(kv-sdk): return 1 or 0 from expire(), not undefined
-- [#2688](https://github.com/gotempsh/temps/pull/2688) docs(cli): document every command group in the generated CLI reference
 
 **OpenAdaptAI/openadapt-evals**
 
