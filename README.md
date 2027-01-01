@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>79 more merged fixes</summary>
+<summary>84 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -143,6 +143,11 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [relay #2560](https://github.com/AgentWorkforce/relay/pull/2560) | An MCP action input that allows more than one type, such as string or null, only accepted the first type listed. |
 | [beeai-framework #2318](https://github.com/i-am-bee/beeai-framework/pull/2318) | Files sent through the LangChain adapter did not reach the model, because they were passed in a format LangChain does not read. |
 | [temps #2812](https://github.com/gotempsh/temps/pull/2812) | Time spent on a page was missed after switching windows and could be counted twice when the page closed during a heartbeat. |
+| [fastmcp #831](https://github.com/punkpeye/fastmcp/pull/831) | A client that registered with null in an optional field was forgotten after a restart and could not sign in again. |
+| [fastmcp #832](https://github.com/punkpeye/fastmcp/pull/832) | Permissions granted by a GitHub Enterprise server were read as one long name, because only github.com was split at the commas. |
+| [fastmcp #833](https://github.com/punkpeye/fastmcp/pull/833) | The inspect command could not connect when the shell was set up to run servers over HTTP. |
+| [harnessrouter #1136](https://github.com/HarnessRouter/harnessrouter/pull/1136) | A WhatsApp heading that ended in C# lost its # sign, because it was treated as heading markup. |
+| [codeburn #2224](https://github.com/getagentseal/codeburn/pull/2224) | Gemini CLI sessions showed no tools, commands or edits, and every tool result counted as a new prompt. |
 
 </details>
 
