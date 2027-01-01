@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>78 more merged fixes</summary>
+<summary>79 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -142,6 +142,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [markstream-vue #916](https://github.com/Simon-He95/markstream-vue/pull/916) | An escaped asterisk inside bold text, a link or another span was read as formatting, so the text rendered wrong. |
 | [relay #2560](https://github.com/AgentWorkforce/relay/pull/2560) | An MCP action input that allows more than one type, such as string or null, only accepted the first type listed. |
 | [beeai-framework #2318](https://github.com/i-am-bee/beeai-framework/pull/2318) | Files sent through the LangChain adapter did not reach the model, because they were passed in a format LangChain does not read. |
+| [temps #2812](https://github.com/gotempsh/temps/pull/2812) | Time spent on a page was missed after switching windows and could be counted twice when the page closed during a heartbeat. |
 
 </details>
 
