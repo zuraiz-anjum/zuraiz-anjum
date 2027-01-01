@@ -147,7 +147,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **82** across **55** projects.
+Merged upstream: **83** across **55** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -227,6 +227,11 @@ Merged upstream: **82** across **55** projects.
 - [#146](https://github.com/RobertTLange/gymnax/pull/146) fix(minatar): stop Asterix spawns from overwriting a live entity
 - [#145](https://github.com/RobertTLange/gymnax/pull/145) fix: stop MountainCarContinuous at the left wall like Gymnasium
 
+**uoftcprg/pokerkit**
+
+- [#68](https://github.com/uoftcprg/pokerkit/pull/68) Count missed small blinds as dead money in PokerStars hands
+- [#59](https://github.com/uoftcprg/pokerkit/pull/59) Keep the commentary of board dealing actions
+
 **0sec-labs/0security**
 
 - [#1645](https://github.com/0sec-labs/0security/pull/1645) fix(bench): keep a saved result when the spend cap skips a scan
@@ -298,10 +303,6 @@ Merged upstream: **82** across **55** projects.
 **Leeroo-AI/kapso**
 
 - [#258](https://github.com/Leeroo-AI/kapso/pull/258) fix(report): an unverified or unjudged attempt is never the deliverable
-
-**letterstory/letter**
-
-- [#73](https://github.com/letterstory/letter/pull/73) fix(crawl): code blocks keep their indentation
 
 **microsoft/FLAML**
 
@@ -383,6 +384,10 @@ Merged upstream: **82** across **55** projects.
 
 - [#7728](https://github.com/stacklok/toolhive/pull/7728) Sort env vars in k8s export output
 
+**thelettercompany/letter**
+
+- [#73](https://github.com/thelettercompany/letter/pull/73) fix(crawl): code blocks keep their indentation
+
 **theopenco/llmgateway**
 
 - [#5738](https://github.com/theopenco/llmgateway/pull/5738) fix(gateway): route Tencent streams as OpenAI
@@ -394,10 +399,6 @@ Merged upstream: **82** across **55** projects.
 **ucbepic/docetl**
 
 - [#566](https://github.com/ucbepic/docetl/pull/566) fix(validation): do not lowercase object field names and enum values
-
-**uoftcprg/pokerkit**
-
-- [#59](https://github.com/uoftcprg/pokerkit/pull/59) Keep the commentary of board dealing actions
 
 <sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>
 
