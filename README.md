@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 51 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 52 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -156,7 +156,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **87** across **56** projects.
+Merged upstream: **92** across **57** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -187,6 +187,13 @@ Merged upstream: **87** across **56** projects.
 - [#1572](https://github.com/openenv/OpenEnv/pull/1572) fix(julia_env): match dangerous calls on a word boundary
 - [#1570](https://github.com/openenv/OpenEnv/pull/1570) fix(tbench2_env): treat a nan or inf reward.txt as no verdict
 - [#1569](https://github.com/openenv/OpenEnv/pull/1569) fix(finqa_env): strip the year label before the percentage points fallback
+
+**punkpeye/fastmcp**
+
+- [#833](https://github.com/punkpeye/fastmcp/pull/833) fix(cli): keep the server on stdio in fastmcp inspect
+- [#832](https://github.com/punkpeye/fastmcp/pull/832) fix(auth): split the scopes that GitHub Enterprise grants
+- [#831](https://github.com/punkpeye/fastmcp/pull/831) fix(auth): treat null client metadata as absent when registering a client
+- [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
 
 **artilai/connect**
 
@@ -221,6 +228,11 @@ Merged upstream: **87** across **56** projects.
 
 - [#1959](https://github.com/Farama-Foundation/Gymnasium/pull/1959) Fix `FuncEnv.transform` not transforming `transition_info`
 - [#1837](https://github.com/Farama-Foundation/Gymnasium/pull/1837) Fix `generate_random_map` hanging for `size=1` or `p=0`
+
+**HarnessRouter/harnessrouter**
+
+- [#1136](https://github.com/HarnessRouter/harnessrouter/pull/1136) fix(tag): keep the # of C# at the end of a WhatsApp heading
+- [#997](https://github.com/HarnessRouter/harnessrouter/pull/997) A wait the provider names in minutes and seconds (7m12s) is passed on
 
 **HKUDS/RAG-Anything**
 
@@ -300,6 +312,10 @@ Merged upstream: **87** across **56** projects.
 
 - [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
 
+**getagentseal/codeburn**
+
+- [#2224](https://github.com/getagentseal/codeburn/pull/2224) Gemini: read tool calls from JSONL sessions
+
 **gpustack/gpustack**
 
 - [#7609](https://github.com/gpustack/gpustack/pull/7609) fix(hub): match the Hugging Face mmproj file only next to main weights
@@ -307,10 +323,6 @@ Merged upstream: **87** across **56** projects.
 **haris-musa/excel-mcp-server**
 
 - [#391](https://github.com/haris-musa/excel-mcp-server/pull/391) fix(calc): leave CELL("width") uncalculated for every column of a shared width
-
-**HarnessRouter/harnessrouter**
-
-- [#997](https://github.com/HarnessRouter/harnessrouter/pull/997) A wait the provider names in minutes and seconds (7m12s) is passed on
 
 **Hebbian-Robotics/hflow**
 
@@ -371,10 +383,6 @@ Merged upstream: **87** across **56** projects.
 **preferencemodel/karotte**
 
 - [#141](https://github.com/preferencemodel/karotte/pull/141) Anchor the RegexJudge examples to the end of the reply
-
-**punkpeye/fastmcp**
-
-- [#740](https://github.com/punkpeye/fastmcp/pull/740) fix: log ping failures as errors for critical, alert and emergency levels
 
 **py-pdf/fpdf2**
 
