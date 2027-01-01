@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>75 more merged fixes</summary>
+<summary>78 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -139,6 +139,9 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [pikepdf #804](https://github.com/pikepdf/pikepdf/pull/804) | Four glyphs of the Symbol font, such as the product and sum signs, were written with the wrong code. |
 | [Kokoro-FastAPI #638](https://github.com/remsky/Kokoro-FastAPI/pull/638) | The web player could not find its API behind a proxy path that starts with `/web`, such as `/webui`. |
 | [pokerkit #68](https://github.com/uoftcprg/pokerkit/pull/68) | PokerStars hands where a returning player posts missed blinds were read wrong, so the pot and the stacks came out wrong. |
+| [markstream-vue #916](https://github.com/Simon-He95/markstream-vue/pull/916) | An escaped asterisk inside bold text, a link or another span was read as formatting, so the text rendered wrong. |
+| [relay #2560](https://github.com/AgentWorkforce/relay/pull/2560) | An MCP action input that allows more than one type, such as string or null, only accepted the first type listed. |
+| [beeai-framework #2318](https://github.com/i-am-bee/beeai-framework/pull/2318) | Files sent through the LangChain adapter did not reach the model, because they were passed in a format LangChain does not read. |
 
 </details>
 
