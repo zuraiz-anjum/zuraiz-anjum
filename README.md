@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 50 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 51 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -150,7 +150,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **83** across **55** projects.
+Merged upstream: **86** across **56** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -220,6 +220,11 @@ Merged upstream: **83** across **55** projects.
 - [#591](https://github.com/HKUDS/RAG-Anything/pull/591) fix(modalprocessors): parse replies with line breaks inside JSON strings
 - [#575](https://github.com/HKUDS/RAG-Anything/pull/575) fix(modalprocessors): don't cut regex fallback fields at escaped quotes
 
+**i-am-bee/beeai-framework**
+
+- [#2318](https://github.com/i-am-bee/beeai-framework/pull/2318) fix(adapters): send files to LangChain models in their format
+- [#2229](https://github.com/i-am-bee/beeai-framework/pull/2229) fix(memory): evict consecutive tool calls with their results in Python TokenMemory
+
 **open-thought/reasoning-gym**
 
 - [#620](https://github.com/open-thought/reasoning-gym/pull/620) Fix knight_swap impossible puzzles that are solvable on the shown board
@@ -229,6 +234,11 @@ Merged upstream: **83** across **55** projects.
 
 - [#146](https://github.com/RobertTLange/gymnax/pull/146) fix(minatar): stop Asterix spawns from overwriting a live entity
 - [#145](https://github.com/RobertTLange/gymnax/pull/145) fix: stop MountainCarContinuous at the left wall like Gymnasium
+
+**Simon-He95/markstream-vue**
+
+- [#916](https://github.com/Simon-He95/markstream-vue/pull/916) fix(parser): keep escaped asterisks literal inside bold, links and other spans
+- [#888](https://github.com/Simon-He95/markstream-vue/pull/888) fix(parser): keep the no-newline marker out of split diff code
 
 **uoftcprg/pokerkit**
 
@@ -242,6 +252,10 @@ Merged upstream: **83** across **55** projects.
 **ag2ai/ag2**
 
 - [#3914](https://github.com/ag2ai/ag2/pull/3914) fix(tealtiger): reserve the call cost before the rate-limit wait
+
+**AgentWorkforce/relay**
+
+- [#2560](https://github.com/AgentWorkforce/relay/pull/2560) fix(cli): accept every listed type in MCP action tool inputs
 
 **apache/burr**
 
@@ -298,10 +312,6 @@ Merged upstream: **83** across **55** projects.
 **huozhi/sugar-high**
 
 - [#372](https://github.com/huozhi/sugar-high/pull/372) fix: keep the text of an open tag that is missing its `>`
-
-**i-am-bee/beeai-framework**
-
-- [#2229](https://github.com/i-am-bee/beeai-framework/pull/2229) fix(memory): evict consecutive tool calls with their results in Python TokenMemory
 
 **Leeroo-AI/kapso**
 
@@ -378,10 +388,6 @@ Merged upstream: **83** across **55** projects.
 **SeraphimSerapis/tool-eval-bench**
 
 - [#429](https://github.com/SeraphimSerapis/tool-eval-bench/pull/429) fix(mmlu): read a label alone on the first line above an explanation
-
-**Simon-He95/markstream-vue**
-
-- [#888](https://github.com/Simon-He95/markstream-vue/pull/888) fix(parser): keep the no-newline marker out of split diff code
 
 **stacklok/toolhive**
 
