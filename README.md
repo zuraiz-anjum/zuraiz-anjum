@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>85 more merged fixes</summary>
+<summary>89 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -149,6 +149,10 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [harnessrouter #1136](https://github.com/HarnessRouter/harnessrouter/pull/1136) | A WhatsApp heading that ended in C# lost its # sign, because it was treated as heading markup. |
 | [codeburn #2224](https://github.com/getagentseal/codeburn/pull/2224) | Gemini CLI sessions showed no tools, commands or edits, and every tool result counted as a new prompt. |
 | [RxPY #947](https://github.com/ReactiveX/RxPY/pull/947) | A timer with a zero delay never sent a value, and the subscriber waited forever. |
+| [labs-molt #380](https://github.com/NVIDIA-NeMo/labs-molt/pull/380) | A correct answer got reward 0 when the model's reasoning mentioned the answer tag before the answer itself. |
+| [coder_eval #311](https://github.com/UiPath/coder_eval/pull/311) | A results file with NaN passed a check that asked for at least 90% accuracy. |
+| [fpdf2 #2514](https://github.com/py-pdf/fpdf2/pull/2514) | Text written before an image in the same paragraph was drawn below the image. |
+| [pyvideotrans #1741](https://github.com/jianchang512/pyvideotrans/pull/1741) | A Chinese dub read numbers with thousands separators wrongly, for example 1,000 as one. |
 
 </details>
 
