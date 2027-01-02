@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>99 more merged fixes</summary>
+<summary>100 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -163,6 +163,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [python-shogi #98](https://github.com/gunyarakun/python-shogi/pull/98) | A hand-built drop of a promoted piece type was accepted as legal, getting around the pawn drop rules. |
 | [VectorizedMultiAgentSimulator #195](https://github.com/proroklab/VectorizedMultiAgentSimulator/pull/195) | In two scenarios an agent's reward depended on its place in the agent list, so the second agent in ball_trajectory always got 0. |
 | [jMetalPy #218](https://github.com/jMetal/jMetalPy/pull/218) | The Binh2 problem never stored its constraint values, so every solution counted as feasible. |
+| [ludwig #4382](https://github.com/ludwig-ai/ludwig/pull/4382) | The GRPO example gave reward 0 to a correct answer followed by a period, as in "The answer is 8." |
 
 </details>
 
