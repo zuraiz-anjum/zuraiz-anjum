@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 53 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 56 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -161,7 +161,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **93** across **58** projects.
+Merged upstream: **97** across **61** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -254,6 +254,11 @@ Merged upstream: **93** across **58** projects.
 - [#620](https://github.com/open-thought/reasoning-gym/pull/620) Fix knight_swap impossible puzzles that are solvable on the shown board
 - [#619](https://github.com/open-thought/reasoning-gym/pull/619) Keep the time and UTC offset in time_intervals weekday datetimes
 
+**py-pdf/fpdf2**
+
+- [#2514](https://github.com/py-pdf/fpdf2/pull/2514) write_html: render the text before an <img> above the image
+- [#2332](https://github.com/py-pdf/fpdf2/pull/2332) write_html: read CSS property names without regard to case
+
 **RobertTLange/gymnax**
 
 - [#146](https://github.com/RobertTLange/gymnax/pull/146) fix(minatar): stop Asterix spawns from overwriting a live entity
@@ -337,6 +342,10 @@ Merged upstream: **93** across **58** projects.
 
 - [#372](https://github.com/huozhi/sugar-high/pull/372) fix: keep the text of an open tag that is missing its `>`
 
+**jianchang512/pyvideotrans**
+
+- [#1741](https://github.com/jianchang512/pyvideotrans/pull/1741) fix(tts): read Chinese numbers with thousands separators as one number
+
 **Leeroo-AI/kapso**
 
 - [#258](https://github.com/Leeroo-AI/kapso/pull/258) fix(report): an unverified or unjudged attempt is never the deliverable
@@ -360,6 +369,10 @@ Merged upstream: **93** across **58** projects.
 **niklasf/python-chess**
 
 - [#1257](https://github.com/niklasf/python-chess/pull/1257) Split alpha from custom SVG arrow colors
+
+**NVIDIA-NeMo/labs-molt**
+
+- [#380](https://github.com/NVIDIA-NeMo/labs-molt/pull/380) fix(grader): do not pair a mentioned <answer> tag with the real answer
 
 **omnara-ai/omnara**
 
@@ -388,10 +401,6 @@ Merged upstream: **93** across **58** projects.
 **preferencemodel/karotte**
 
 - [#141](https://github.com/preferencemodel/karotte/pull/141) Anchor the RegexJudge examples to the end of the reply
-
-**py-pdf/fpdf2**
-
-- [#2332](https://github.com/py-pdf/fpdf2/pull/2332) write_html: read CSS property names without regard to case
 
 **pydantic/genai-prices**
 
@@ -432,6 +441,10 @@ Merged upstream: **93** across **58** projects.
 **ucbepic/docetl**
 
 - [#566](https://github.com/ucbepic/docetl/pull/566) fix(validation): do not lowercase object field names and enum values
+
+**UiPath/coder_eval**
+
+- [#311](https://github.com/UiPath/coder_eval/pull/311) fix(grading): refuse NaN and Infinity in json_check
 
 <sub>Updated daily from the GitHub search API by <code>scripts/upstream.py</code>.</sub>
 
