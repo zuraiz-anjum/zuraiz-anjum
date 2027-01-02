@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>91 more merged fixes</summary>
+<summary>94 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -155,6 +155,9 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [pyvideotrans #1741](https://github.com/jianchang512/pyvideotrans/pull/1741) | A Chinese dub read numbers with thousands separators wrongly, for example 1,000 as one. |
 | [ElegantRL #500](https://github.com/AI4Finance-Foundation/ElegantRL/pull/500) | Training with prioritized replay crashed, because the sum tree search could stop before reaching the leaves. |
 | [traceAI #955](https://github.com/future-agi/traceAI/pull/955) | A base URL ending in a slash sent the custom eval requests to a path with a double slash. |
+| [xuance #236](https://github.com/agi-brain/xuance/pull/236) | The RoboticWarehouse env returned random noise as the global state, so QMIX and similar methods trained on it. |
+| [xuance #237](https://github.com/agi-brain/xuance/pull/237) | When one of several parallel envs reset, off-policy multi-agent training stored its global state for all of them. |
+| [hflow #923](https://github.com/Hebbian-Robotics/hflow/pull/923) | The episode timeline labelled minimum values as minutes, so a brightness of 16 read as 16 minutes. |
 
 </details>
 
