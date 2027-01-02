@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>89 more merged fixes</summary>
+<summary>91 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -153,6 +153,8 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [coder_eval #311](https://github.com/UiPath/coder_eval/pull/311) | A results file with NaN passed a check that asked for at least 90% accuracy. |
 | [fpdf2 #2514](https://github.com/py-pdf/fpdf2/pull/2514) | Text written before an image in the same paragraph was drawn below the image. |
 | [pyvideotrans #1741](https://github.com/jianchang512/pyvideotrans/pull/1741) | A Chinese dub read numbers with thousands separators wrongly, for example 1,000 as one. |
+| [ElegantRL #500](https://github.com/AI4Finance-Foundation/ElegantRL/pull/500) | Training with prioritized replay crashed, because the sum tree search stopped one level short of the leaves. |
+| [traceAI #955](https://github.com/future-agi/traceAI/pull/955) | A base URL ending in a slash sent the custom eval requests to a path with a double slash. |
 
 </details>
 
