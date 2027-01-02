@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 56 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 59 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -166,7 +166,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **97** across **61** projects.
+Merged upstream: **102** across **64** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -229,6 +229,11 @@ Merged upstream: **97** across **61** projects.
 - [#3614](https://github.com/rhesis-ai/rhesis/pull/3614) fix(sdk): match verdicts that echo the prompt label or add a period
 - [#3603](https://github.com/rhesis-ai/rhesis/pull/3603) fix(sdk): don't reuse a duplicated verdict for a skipped contract criterion
 
+**agi-brain/xuance**
+
+- [#237](https://github.com/agi-brain/xuance/pull/237) [Fix] Keep each environment's own global state in PyTorch off-policy MARL
+- [#236](https://github.com/agi-brain/xuance/pull/236) [Fix] Return the observations as the global state of RoboticWarehouse
+
 **comet-ml/opik**
 
 - [#10587](https://github.com/comet-ml/opik/pull/10587) [issue-10586] [SDK] fix: keep BLEU weights when truncation leaves only zeros
@@ -243,6 +248,11 @@ Merged upstream: **97** across **61** projects.
 
 - [#1136](https://github.com/HarnessRouter/harnessrouter/pull/1136) fix(tag): keep the # of C# at the end of a WhatsApp heading
 - [#997](https://github.com/HarnessRouter/harnessrouter/pull/997) A wait the provider names in minutes and seconds (7m12s) is passed on
+
+**Hebbian-Robotics/hflow**
+
+- [#923](https://github.com/Hebbian-Robotics/hflow/pull/923) fix(server): stop labelling minimum measurements as minutes on the timeline
+- [#860](https://github.com/Hebbian-Robotics/hflow/pull/860) fix(episode): read protobuf message fields in to_numpy and to_arrow
 
 **HKUDS/RAG-Anything**
 
@@ -291,6 +301,10 @@ Merged upstream: **97** across **61** projects.
 
 - [#2560](https://github.com/AgentWorkforce/relay/pull/2560) fix(cli): accept every listed type in MCP action tool inputs
 
+**AI4Finance-Foundation/ElegantRL**
+
+- [#500](https://github.com/AI4Finance-Foundation/ElegantRL/pull/500) Fix prioritized replay sampling and its crash during training
+
 **apache/burr**
 
 - [#1113](https://github.com/apache/burr/pull/1113) fix(core): use format kwarg in visualize when the path has no suffix
@@ -323,6 +337,10 @@ Merged upstream: **97** across **61** projects.
 
 - [#206](https://github.com/Farama-Foundation/MO-Gymnasium/pull/206) Add the 18-step enemy-free tour to the resource-gathering Pareto front
 
+**future-agi/traceAI**
+
+- [#955](https://github.com/future-agi/traceAI/pull/955) fix(fi-instrumentation-otel): strip trailing slash from FI_BASE_URL in eval requests
+
 **generalaction/emdash**
 
 - [#3846](https://github.com/generalaction/emdash/pull/3846) fix(ssh): ignore trailing comments and negated Host patterns
@@ -338,10 +356,6 @@ Merged upstream: **97** across **61** projects.
 **haris-musa/excel-mcp-server**
 
 - [#391](https://github.com/haris-musa/excel-mcp-server/pull/391) fix(calc): leave CELL("width") uncalculated for every column of a shared width
-
-**Hebbian-Robotics/hflow**
-
-- [#860](https://github.com/Hebbian-Robotics/hflow/pull/860) fix(episode): read protobuf message fields in to_numpy and to_arrow
 
 **huozhi/sugar-high**
 
