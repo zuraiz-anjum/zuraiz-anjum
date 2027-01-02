@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>97 more merged fixes</summary>
+<summary>99 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -161,6 +161,8 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [python-shogi #87](https://github.com/gunyarakun/python-shogi/pull/87) | A drop onto a square that already had a piece was accepted as a legal move. |
 | [mcp-remote #441](https://github.com/punkpeye/mcp-remote/pull/441) | Stopping the proxy with SIGTERM left the remote session open, because no DELETE was sent. |
 | [python-shogi #98](https://github.com/gunyarakun/python-shogi/pull/98) | A hand-built drop of a promoted piece type was accepted as legal, getting around the pawn drop rules. |
+| [VectorizedMultiAgentSimulator #195](https://github.com/proroklab/VectorizedMultiAgentSimulator/pull/195) | In two scenarios an agent's reward depended on its place in the agent list, so the second agent in ball_trajectory always got 0. |
+| [jMetalPy #218](https://github.com/jMetal/jMetalPy/pull/218) | The Binh2 problem never stored its constraint values, so every solution counted as feasible. |
 
 </details>
 
