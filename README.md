@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>84 more merged fixes</summary>
+<summary>85 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -148,6 +148,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [fastmcp #833](https://github.com/punkpeye/fastmcp/pull/833) | The inspect command could not connect when the shell was set up to run servers over HTTP. |
 | [harnessrouter #1136](https://github.com/HarnessRouter/harnessrouter/pull/1136) | A WhatsApp heading that ended in C# lost its # sign, because it was treated as heading markup. |
 | [codeburn #2224](https://github.com/getagentseal/codeburn/pull/2224) | Gemini CLI sessions showed no tools, commands or edits, and every tool result counted as a new prompt. |
+| [RxPY #947](https://github.com/ReactiveX/RxPY/pull/947) | A timer with a zero delay never sent a value, and the subscriber waited forever. |
 
 </details>
 
