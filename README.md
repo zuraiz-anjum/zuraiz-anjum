@@ -3,7 +3,7 @@
 Right now I lead a small team building RL environments and evals that AI models are trained and tested on. Outside that I build LLM features with RAG, agent systems, forecasting and data pipelines, and full-stack web apps (MERN, and React with Django).
 
 <!-- MERGEDLINE:START -->
-**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 52 more projects.**
+**Merged fixes in OSWorld, OpenEnv, LiteLLM, Gymnasium, Opik and 53 more projects.**
 <!-- MERGEDLINE:END -->
 
 > A pass should mean the work was done.
@@ -157,7 +157,7 @@ Eight of these written up case by case, with the inputs and numbers: [Eight grad
 The live list, straight from GitHub: [my merged pull requests in other people's repos](https://github.com/search?q=author%3Azuraiz-anjum+is%3Apr+is%3Amerged+-user%3Azuraiz-anjum&type=pullrequests).
 
 <!-- UPSTREAM:START -->
-Merged upstream: **92** across **57** projects.
+Merged upstream: **93** across **58** projects.
 
 <details>
 <summary>Every merged upstream pull request</summary>
@@ -392,6 +392,10 @@ Merged upstream: **92** across **57** projects.
 **pydantic/genai-prices**
 
 - [#1104](https://github.com/pydantic/genai-prices/pull/1104) Price deepseek-chat and deepseek-reasoner after DeepSeek ended off-peak pricing
+
+**ReactiveX/RxPY**
+
+- [#947](https://github.com/ReactiveX/RxPY/pull/947) fix(observable): accept a zero delay in generate_with_relative_time
 
 **remsky/Kokoro-FastAPI**
 
