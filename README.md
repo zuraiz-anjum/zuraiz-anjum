@@ -60,7 +60,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 
 <!-- The count in the summary below is typed by hand: update it when a row is added or moved. -->
 <details>
-<summary>96 more merged fixes</summary>
+<summary>97 more merged fixes</summary>
 
 | fix | what was wrong |
 |:-|:-|
@@ -160,6 +160,7 @@ Most of my fixes are in eval harnesses and RL environments, where a grader score
 | [hflow #923](https://github.com/Hebbian-Robotics/hflow/pull/923) | The episode timeline labelled minimum values as minutes, so a brightness of 16 read as 16 minutes. |
 | [python-shogi #87](https://github.com/gunyarakun/python-shogi/pull/87) | A drop onto a square that already had a piece was accepted as a legal move. |
 | [mcp-remote #441](https://github.com/punkpeye/mcp-remote/pull/441) | Stopping the proxy with SIGTERM left the remote session open, because no DELETE was sent. |
+| [python-shogi #98](https://github.com/gunyarakun/python-shogi/pull/98) | A hand-built drop of a promoted piece type was accepted as legal, getting around the pawn drop rules. |
 
 </details>
 
